@@ -70,6 +70,11 @@
   color: var(--white-muted); padding: .7rem 1rem 0;
   background: var(--bg); display: block;
 }
+.con-f-optional {
+  font-size: .52rem; letter-spacing: .12em;
+  color: var(--white-muted); opacity: .55;
+  text-transform: none; font-family: var(--font-body);
+}
 .con-f input,
 .con-f textarea,
 .con-f select {

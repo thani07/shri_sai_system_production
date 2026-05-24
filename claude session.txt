@@ -1,0 +1,14 @@
+ Your session ID is:                                                                                    
+                                     
+  42f47b7a-ad25-434d-a692-bd0a8e1e30e3                                                                   
+                                                                                                         
+  To resume this conversation later, just open Claude Code and reference this session. The full          
+  transcript is saved at:                               
+
+  C:\Users\thanigaivel.V\.claude\projects\C--Users-thanigaivel-V-Music-shrisai-systems\42f47b7a-ad25-434d
+  -a692-bd0a8e1e30e3.jsonl
+
+  Also, your project memory is saved at:
+  C:\Users\thanigaivel.V\.claude\projects\C--Users-thanigaivel-V-Music-shrisai-systems\memory\
+
+  So even in a new session, Claude Code will remember the project context automatically.

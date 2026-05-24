@@ -15,7 +15,7 @@ const cells = [
     num: '02',
     label: 'Foam Cutting Line',
     tag: 'PRECISION CNC CUTTING',
-    src:  ['videos/industrial1.mp4', 'videos/sora.mp4'],
+    src:  ['videos/factory.mp4', 'videos/sora.mp4'],
     quote: 'Engineered for <em>zero tolerance.</em>',
   },
   {
@@ -23,7 +23,7 @@ const cells = [
     num: '03',
     label: 'Quality Control',
     tag: 'EVERY PIECE INSPECTED',
-    src:  ['videos/industrial2.mp4', 'videos/sora.mp4'],
+    src:  ['videos/factory2.mp4', 'videos/sora.mp4'],
     quote: null,
   },
 ];
