@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(cmd /c \"mklink /J \\\\\"C:\\\\Users\\\\thanigaivel.V\\\\Music\\\\shrisai systems\\\\public\\\\images\\\\\" \\\\\"C:\\\\Users\\\\thanigaivel.V\\\\Music\\\\shrisai systems\\\\images\\\\\"\")",
+      "Bash(cmd /c \"mklink /J \\\\\"C:\\\\Users\\\\thanigaivel.V\\\\Music\\\\shrisai systems\\\\public\\\\videos\\\\\" \\\\\"C:\\\\Users\\\\thanigaivel.V\\\\Music\\\\shrisai systems\\\\videos\\\\\"\")",
+      "Bash(cmd:*)"
+    ]
+  }
+}

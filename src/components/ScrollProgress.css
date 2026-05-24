@@ -1,0 +1,5 @@
+#sprogress {
+  position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 10001;
+  background: linear-gradient(90deg, var(--gold3), var(--gold), var(--gold2));
+  transform-origin: left; transform: scaleX(0);
+}

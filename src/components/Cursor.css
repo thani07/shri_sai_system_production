@@ -1,0 +1,17 @@
+#c-dot {
+  position: fixed; width: 6px; height: 6px;
+  background: radial-gradient(circle, #FFF3A0 0%, #FFD700 100%);
+  border-radius: 50%;
+  pointer-events: none; z-index: 99999;
+  transform: translate(-50%,-50%);
+  mix-blend-mode: screen;
+  box-shadow: 0 0 12px rgba(255,215,0,0.8);
+}
+#c-ring {
+  position: fixed; width: 36px; height: 36px;
+  border: 1px solid rgba(255,215,0,.5); border-radius: 50%;
+  pointer-events: none; z-index: 99998;
+  transform: translate(-50%,-50%);
+  transition: width .25s, height .25s, border-color .25s;
+}
+#c-ring.big { width: 72px; height: 72px; border-color: var(--gold); }

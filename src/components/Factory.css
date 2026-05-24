@@ -1,0 +1,247 @@
+/* ── FACTORY SECTION ──────────────────────────────────────────────────── */
+#factory { padding: 9rem 0 7rem; background: var(--bg); }
+
+.fac-header { margin-bottom: 3.5rem; }
+
+/* ── CINEMATIC GRID ───────────────────────────────────────────────────── */
+/*
+  Layout (desktop):
+  [ portrait  01  ] [ landscape-a  02  ]
+  [ portrait  01  ] [ landscape-b  03  ]
+
+  Portrait cell = 1/3 width, full height (~680px)
+  Each landscape = 2/3 width, half height (~340px)
+*/
+.fac-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 340px 340px;
+  gap: 3px;
+  background: rgba(255,215,0,0.06);   /* gap colour = faint gold */
+}
+
+/* Portrait — spans both rows */
+.fac-cell--portrait {
+  grid-column: 1;
+  grid-row: 1 / 3;
+}
+
+/* Landscape A — top right */
+.fac-cell--landscape-a {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* Landscape B — bottom right */
+.fac-cell--landscape-b {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+/* ── CELL BASE ────────────────────────────────────────────────────────── */
+.fac-cell {
+  position: relative;
+  overflow: hidden;
+  background: #0a0a0a;
+  cursor: none;
+}
+
+/* Video */
+.fac-cell__video {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform .8s cubic-bezier(.25,.46,.45,.94),
+              filter .6s ease;
+  filter: brightness(.82) saturate(.9);
+  will-change: transform;
+}
+.fac-cell:hover .fac-cell__video {
+  transform: scale(1.05);
+  filter: brightness(.95) saturate(1.1);
+}
+
+/* Cinematic veil — strong at bottom, light at top */
+.fac-cell__veil {
+  position: absolute; inset: 0; z-index: 1;
+  background:
+    linear-gradient(to top,
+      rgba(5,5,5,.95) 0%,
+      rgba(5,5,5,.35) 40%,
+      rgba(5,5,5,.08) 70%,
+      transparent    100%),
+    linear-gradient(135deg,
+      rgba(255,215,0,.04) 0%,
+      transparent 50%);
+  pointer-events: none;
+}
+
+/* Top gold accent line — slides in on hover */
+.fac-cell__top-line {
+  position: absolute; top: 0; left: 0; right: 0; height: 2px; z-index: 4;
+  background: var(--gold-grad); background-size: 200% 100%;
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .5s cubic-bezier(.25,.46,.45,.94);
+  animation: none;
+}
+.fac-cell:hover .fac-cell__top-line {
+  transform: scaleX(1);
+  animation: shineMove 3s ease-in-out infinite;
+}
+
+/* Film-grain noise texture */
+.fac-cell__grain {
+  position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  opacity: .035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
+
+/* Number badge — top left */
+.fac-cell__num {
+  position: absolute; top: 1.4rem; left: 1.4rem; z-index: 5;
+  font-family: var(--font-display);
+  font-size: 1rem; letter-spacing: .18em;
+  color: var(--gold);
+  background: rgba(5,5,5,.65);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,215,0,.25);
+  padding: .3rem .7rem;
+  line-height: 1;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+  transition: background .3s, border-color .3s;
+}
+.fac-cell:hover .fac-cell__num {
+  background: rgba(255,215,0,.15);
+  border-color: var(--gold);
+}
+
+/* Category tag — top right */
+.fac-cell__tag {
+  position: absolute; top: 1.4rem; right: 1.4rem; z-index: 5;
+  font-family: var(--font-mono); font-size: .52rem;
+  letter-spacing: .2em; text-transform: uppercase;
+  color: var(--white-muted);
+  opacity: 0; transform: translateY(-6px);
+  transition: opacity .35s .05s, transform .35s .05s;
+}
+.fac-cell:hover .fac-cell__tag { opacity: 1; transform: none; }
+
+/* Quote text — landscape cells only, centre overlay */
+.fac-cell__quote {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 2rem);
+  letter-spacing: .04em;
+  color: var(--white);
+  text-align: center;
+  line-height: 1.1;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity .4s .1s;
+  pointer-events: none;
+  text-shadow: 0 2px 24px rgba(0,0,0,.8);
+}
+.fac-cell__quote em {
+  font-style: normal;
+  background: var(--gold-grad); background-size: 200% 200%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shineMove 4s ease-in-out infinite;
+}
+.fac-cell:hover .fac-cell__quote { opacity: 1; }
+
+/* Bottom info bar */
+.fac-cell__bar {
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 5;
+  padding: 1.1rem 1.4rem;
+  display: flex; align-items: center; justify-content: space-between;
+  transform: translateY(4px);
+  transition: transform .35s;
+}
+.fac-cell:hover .fac-cell__bar { transform: none; }
+
+/* LIVE indicator */
+.fac-cell__bar-pulse {
+  display: flex; align-items: center; gap: .45rem;
+  font-family: var(--font-mono); font-size: .52rem;
+  letter-spacing: .22em; color: var(--gold);
+}
+.fac-cell__pulse-dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 6px var(--gold);
+  animation: livePulse 1.8s ease-in-out infinite;
+}
+@keyframes livePulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: .35; transform: scale(.7); }
+}
+
+/* Label */
+.fac-cell__label {
+  font-family: var(--font-display);
+  font-size: clamp(.9rem, 1.2vw, 1.15rem);
+  letter-spacing: .06em;
+  color: var(--white);
+}
+
+/* Gold border outline — reveals on hover */
+.fac-cell__border {
+  position: absolute; inset: 0; z-index: 6;
+  border: 1px solid rgba(255,215,0,.06);
+  pointer-events: none;
+  transition: border-color .4s;
+}
+.fac-cell:hover .fac-cell__border { border-color: rgba(255,215,0,.35); }
+
+/* ── FOOTER STRIP ─────────────────────────────────────────────────────── */
+.fac-footer {
+  margin-top: 2rem;
+  display: flex; align-items: center; justify-content: center; gap: 1.6rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255,215,0,.08);
+}
+.fac-footer__label {
+  font-family: var(--font-mono); font-size: .6rem;
+  letter-spacing: .22em; text-transform: uppercase;
+  color: var(--white-muted);
+}
+.fac-footer__sep {
+  font-size: .45rem; color: var(--gold); opacity: .5;
+}
+
+/* ── RESPONSIVE ───────────────────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .fac-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 260px 260px;
+  }
+  /* On tablet: portrait gets its own row, then two landscape side by side */
+  .fac-cell--portrait   { grid-column: 1 / 3; grid-row: 1; }
+  .fac-cell--landscape-a { grid-column: 1;     grid-row: 2; }
+  .fac-cell--landscape-b { grid-column: 2;     grid-row: 2; }
+}
+@media (max-width: 600px) {
+  .fac-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 280px 220px 220px;
+  }
+  .fac-cell--portrait    { grid-column: 1; grid-row: 1; }
+  .fac-cell--landscape-a { grid-column: 1; grid-row: 2; }
+  .fac-cell--landscape-b { grid-column: 1; grid-row: 3; }
+
+  .fac-cell__quote { white-space: normal; }
+  .fac-footer { flex-wrap: wrap; gap: .8rem; }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .fac-cell__video      { transition: none; }
+  .fac-cell:hover .fac-cell__video { transform: none; }
+  .fac-cell__top-line   { transition: none; animation: none !important; }
+  .fac-cell__pulse-dot  { animation: none; opacity: 1; }
+}

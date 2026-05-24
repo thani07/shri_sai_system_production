@@ -1,0 +1,2777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SHRI SAI SYSTEMS — Total Packing Solution · ESD Packaging · Chennai</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --gold:    #FFD700;
+  --gold-lt: #FFF3A0;
+  --gold2:   #FFA500;
+  --gold3:   #B8860B;
+  --gold-deep:#8B6914;
+  --gold-grad: linear-gradient(135deg, #FFF3A0 0%, #FFD700 30%, #B8860B 65%, #FFD700 90%, #FFF3A0 100%);
+  --gold-grad-rev: linear-gradient(135deg, #B8860B 0%, #FFD700 50%, #FFF3A0 100%);
+  --gold-glow: rgba(255,215,0,0.45);
+  --bg:      #050505;
+  --bg2:     #0a0a0a;
+  --bg-grad: linear-gradient(135deg, #0a0a0a 0%, #141414 100%);
+  --surface: linear-gradient(145deg, #1a1a1a 0%, #0d0d0d 100%);
+  --surface-solid: #141414;
+  --surface2: #1a1a1a;
+  --surface2-solid:#1a1a1a;
+  --glass: rgba(20,20,20,0.65);
+  --glass-border: rgba(255,215,0,0.15);
+  --white:   #FFFFFF;
+  --white-dim:#bcbcbc;
+  --white-muted:#666666;
+  --shine: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.02) 40%, transparent 50%, rgba(255,255,255,0.04) 100%);
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body:    'DM Sans', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+}
+*,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background:
+    radial-gradient(ellipse at 30% 0%, rgba(255,215,0,0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(255,165,0,0.03) 0%, transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+  color: var(--white);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* GLOSSY GOLD TEXT */
+.s-title .g, .vdiv-quote .g, .hero-h1 .gold {
+  background: var(--gold-grad);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 30px rgba(255,215,0,0.25));
+  animation: shineMove 6s ease-in-out infinite;
+}
+@keyframes shineMove {
+  0%,100% { background-position: 0% 50%; }
+  50%     { background-position: 100% 50%; }
+}
+::selection { background: rgba(255,215,0,0.3); }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--gold3); }
+
+/* ── CURSOR ─────────────────────────────────────────────────────────── */
+#c-dot {
+  position: fixed; width: 6px; height: 6px;
+  background: radial-gradient(circle, #FFF3A0 0%, #FFD700 100%);
+  border-radius: 50%;
+  pointer-events: none; z-index: 99999;
+  transform: translate(-50%,-50%);
+  mix-blend-mode: screen;
+  box-shadow: 0 0 12px rgba(255,215,0,0.8);
+}
+#c-ring {
+  position: fixed; width: 36px; height: 36px;
+  border: 1px solid rgba(255,215,0,.5); border-radius: 50%;
+  pointer-events: none; z-index: 99998;
+  transform: translate(-50%,-50%);
+  transition: width .25s, height .25s, border-color .25s;
+}
+#c-ring.big { width: 72px; height: 72px; border-color: var(--gold); }
+
+/* ── PROGRESS BAR ───────────────────────────────────────────────────── */
+#sprogress {
+  position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 10001;
+  background: linear-gradient(90deg, var(--gold3), var(--gold), var(--gold2));
+  transform-origin: left; transform: scaleX(0);
+}
+
+/* ── NAV ─────────────────────────────────────────────────────────────── */
+#nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 9000;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.5rem 3.5rem;
+  transition: background .4s, backdrop-filter .4s, padding .3s;
+}
+#nav.solid {
+  background: rgba(5,5,5,.75);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border-bottom: 1px solid rgba(255,215,0,.12);
+  padding: 1rem 3.5rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,.4);
+}
+.nav-logo {
+  font-family: var(--font-display);
+  font-size: 1.6rem; letter-spacing: .1em;
+  color: var(--white); text-decoration: none;
+}
+.nav-logo span { color: var(--gold); }
+.nav-links { display: flex; gap: 2.5rem; list-style: none; }
+.nav-links a {
+  font-family: var(--font-mono); font-size: .68rem;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--white-dim); text-decoration: none;
+  transition: color .2s;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-phone {
+  font-family: var(--font-mono); font-size: .72rem;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: #4a3500;
+  background: var(--gold-grad);
+  background-size: 200% 200%;
+  padding: .65rem 1.6rem; text-decoration: none;
+  transition: box-shadow .3s, background-position .4s, transform .2s;
+  display: flex; align-items: center; gap: .5rem;
+  font-weight: 600;
+  box-shadow: 0 4px 18px rgba(255,215,0,.25), inset 0 1px 0 rgba(255,255,255,.4);
+  position: relative; overflow: hidden;
+}
+.nav-phone::after {
+  content: ''; position: absolute; top: 0; left: -100%;
+  width: 60%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+  transition: left .6s;
+}
+.nav-phone:hover::after { left: 130%; }
+.nav-phone:hover { box-shadow: 0 6px 28px var(--gold-glow), inset 0 1px 0 rgba(255,255,255,.5); transform: translateY(-1px); background-position: 100% 50%; }
+.nav-phone svg { width: 14px; height: 14px; }
+
+/* ── HERO ─────────────────────────────────────────────────────────── */
+#hero {
+  position: relative; width: 100%;
+  min-height: 100vh; padding: 9rem 0 5rem;
+  overflow: hidden;
+  display: flex; align-items: center;
+}
+#hero-vid {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; z-index: 0;
+}
+.hero-veil {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(135deg, rgba(8,8,8,.92) 0%, rgba(8,8,8,.55) 55%, rgba(8,8,8,.85) 100%);
+}
+.hero-grid {
+  position: absolute; inset: 0; z-index: 2;
+  background-image:
+    linear-gradient(rgba(255,215,0,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,215,0,.025) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+.hero-wrap {
+  position: relative; z-index: 4;
+  max-width: 1400px; margin: 0 auto; padding: 0 3.5rem;
+  width: 100%;
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 5rem;
+  align-items: center;
+}
+.hero-eyebrow {
+  font-family: var(--font-mono); font-size: .68rem;
+  letter-spacing: .35em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 1.6rem;
+  display: flex; align-items: center; gap: 1rem;
+  opacity: 0; animation: fadeUp .7s .2s forwards;
+}
+.hero-eyebrow::before {
+  content: ''; width: 50px; height: 1px; background: var(--gold); opacity: .5;
+}
+.hero-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 8vw, 9rem);
+  line-height: .92; color: var(--white);
+  letter-spacing: .015em; margin-bottom: 1.8rem;
+}
+.hero-h1 .line { display: block; overflow: hidden; }
+.hero-h1 .word {
+  display: inline-block; transform: translateY(110%);
+  animation: slideUp .8s ease forwards;
+}
+.hero-h1 .gold { color: var(--gold); }
+.hero-h1 .w1 { animation-delay: .35s; }
+.hero-h1 .w2 { animation-delay: .5s; }
+.hero-h1 .w3 { animation-delay: .65s; }
+.hero-sub {
+  font-size: clamp(.95rem, 1.2vw, 1.15rem); color: var(--white-dim);
+  line-height: 1.7; font-weight: 300; margin-bottom: 2.2rem;
+  max-width: 560px;
+  opacity: 0; animation: fadeUp .8s .85s forwards;
+}
+.hero-tags {
+  display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2.5rem;
+  opacity: 0; animation: fadeUp .7s 1s forwards;
+}
+.hero-tag {
+  font-family: var(--font-mono); font-size: .58rem;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--gold); border: 1px solid rgba(255,215,0,.25);
+  padding: .45rem .9rem;
+}
+.hero-btns {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  opacity: 0; animation: fadeUp .7s 1.15s forwards;
+}
+.btn-gold {
+  font-family: var(--font-mono); font-size: .72rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  background: var(--gold-grad);
+  background-size: 200% 200%;
+  color: #3a2800;
+  border: none; padding: 1.1rem 2.5rem; cursor: none;
+  transition: box-shadow .3s, transform .2s, background-position .4s;
+  text-decoration: none; display: inline-flex; align-items: center; gap: .6rem;
+  font-weight: 600;
+  box-shadow: 0 6px 22px rgba(255,215,0,.3), inset 0 1px 0 rgba(255,255,255,.45);
+  position: relative; overflow: hidden;
+}
+.btn-gold::after {
+  content: ''; position: absolute; top: 0; left: -100%;
+  width: 50%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+  transition: left .7s;
+}
+.btn-gold:hover::after { left: 150%; }
+.btn-gold:hover { box-shadow: 0 10px 38px var(--gold-glow), inset 0 1px 0 rgba(255,255,255,.6); transform: translateY(-3px); background-position: 100% 50%; }
+.btn-outline {
+  font-family: var(--font-mono); font-size: .72rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  background: transparent; color: var(--white);
+  border: 1px solid rgba(255,255,255,.2);
+  padding: 1.1rem 2.5rem; cursor: none;
+  transition: border-color .3s, color .3s;
+  text-decoration: none; display: inline-flex; align-items: center; gap: .6rem;
+}
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+
+/* HERO CONTACT CARD */
+.hero-card {
+  background: linear-gradient(145deg, rgba(30,30,30,0.75) 0%, rgba(10,10,10,0.75) 100%);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255,215,0,.18);
+  padding: 2.8rem;
+  position: relative;
+  box-shadow:
+    0 20px 60px rgba(0,0,0,.4),
+    inset 0 1px 0 rgba(255,255,255,.06);
+  opacity: 0; animation: fadeUp .9s 1.1s forwards;
+}
+.hero-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  animation: shineMove 4s ease-in-out infinite;
+}
+.hero-card::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, transparent 35%);
+}
+.hero-card-title {
+  font-family: var(--font-mono); font-size: .65rem;
+  letter-spacing: .25em; color: var(--gold);
+  margin-bottom: 1.8rem;
+}
+.hcc-row { display: flex; gap: 1rem; margin-bottom: 1.4rem; align-items: flex-start; }
+.hcc-ico {
+  width: 36px; height: 36px; flex-shrink: 0;
+  border: 1px solid rgba(255,215,0,.25);
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(145deg, rgba(255,215,0,.12) 0%, rgba(255,215,0,.02) 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+}
+.hcc-ico svg { width: 16px; height: 16px; stroke: var(--gold); fill: none; stroke-width: 1.6; }
+.hcc-lbl {
+  font-family: var(--font-mono); font-size: .58rem;
+  letter-spacing: .2em; color: var(--white-muted);
+  text-transform: uppercase; margin-bottom: .25rem;
+}
+.hcc-val { font-size: .95rem; color: var(--white); font-weight: 500; line-height: 1.4; }
+.hcc-val a { color: var(--white); text-decoration: none; }
+.hcc-val a:hover { color: var(--gold); }
+.hcc-divider {
+  height: 1px; background: rgba(255,215,0,.08);
+  margin: 1.6rem 0;
+}
+.hcc-gst {
+  font-family: var(--font-mono); font-size: .68rem;
+  color: var(--gold); letter-spacing: .15em;
+  background: linear-gradient(135deg, rgba(255,215,0,.14) 0%, rgba(255,215,0,.04) 100%);
+  padding: .55rem .9rem; border-left: 2px solid var(--gold);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
+}
+.hcc-gst-lbl {
+  font-size: .55rem; color: var(--white-muted);
+  letter-spacing: .25em; text-transform: uppercase;
+  display: block; margin-bottom: .2rem;
+}
+
+.scroll-cue {
+  position: absolute; bottom: 2rem; left: 50%;
+  transform: translateX(-50%); z-index: 4;
+  display: flex; flex-direction: column; align-items: center; gap: .5rem;
+  opacity: 0; animation: fadeIn .8s 1.8s forwards;
+}
+.scroll-cue-line {
+  width: 1px; height: 50px;
+  background: linear-gradient(to bottom, transparent, var(--gold));
+  animation: pulse 1.6s infinite;
+}
+.scroll-cue-txt {
+  font-family: var(--font-mono); font-size: .55rem;
+  letter-spacing: .25em; color: var(--white-muted); text-transform: uppercase;
+}
+
+/* ── STATS ──────────────────────────────────────────────────────────── */
+#stats {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+  border-top: 1px solid rgba(255,215,0,.12);
+  border-bottom: 1px solid rgba(255,215,0,.12);
+  padding: 4.5rem 0;
+  position: relative; z-index: 1;
+  box-shadow: inset 0 1px 0 rgba(255,215,0,.04);
+}
+.stats-row {
+  max-width: 1400px; margin: 0 auto; padding: 0 3.5rem;
+  display: grid; grid-template-columns: repeat(4,1fr);
+}
+.stat { text-align: center; padding: 0 2rem; position: relative; }
+.stat:not(:last-child)::after {
+  content: ''; position: absolute; right: 0; top: 15%; bottom: 15%;
+  width: 1px; background: rgba(255,215,0,.1);
+}
+.stat-n {
+  font-family: var(--font-display); font-size: 3.8rem;
+  background: var(--gold-grad);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1; letter-spacing: .02em;
+  filter: drop-shadow(0 2px 20px rgba(255,215,0,.2));
+  animation: shineMove 5s ease-in-out infinite;
+}
+.stat-u { font-size: 1.7rem; color: var(--gold2); }
+.stat-l {
+  font-family: var(--font-mono); font-size: .62rem;
+  letter-spacing: .2em; text-transform: uppercase;
+  color: var(--white-dim); margin-top: .7rem;
+}
+
+/* ── SECTION COMMONS ────────────────────────────────────────────────── */
+.wrap { max-width: 1400px; margin: 0 auto; padding: 0 3.5rem; }
+.s-eye {
+  font-family: var(--font-mono); font-size: .64rem;
+  letter-spacing: .32em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: .9rem;
+}
+.s-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 5.2vw, 5.5rem);
+  line-height: .95; color: var(--white);
+  letter-spacing: .02em; margin-bottom: 1.4rem;
+}
+.s-title .g { color: var(--gold); }
+.s-sub {
+  font-size: 1rem; color: var(--white-dim);
+  max-width: 540px; line-height: 1.75; font-weight: 300;
+}
+
+/* ── REVEAL ─────────────────────────────────────────────────────────── */
+.rv  { opacity:0; transform:translateY(50px); transition:opacity .85s ease,transform .85s ease; }
+.rvl { opacity:0; transform:translateX(-60px); transition:opacity .85s ease,transform .85s ease; }
+.rvr { opacity:0; transform:translateX(60px); transition:opacity .85s ease,transform .85s ease; }
+.rv3 { opacity:0; transform:perspective(900px) rotateX(20deg) translateY(40px); transition:opacity .85s ease,transform .85s ease; }
+.vis { opacity:1 !important; transform:none !important; }
+.d1{transition-delay:.08s} .d2{transition-delay:.16s} .d3{transition-delay:.24s}
+.d4{transition-delay:.32s} .d5{transition-delay:.4s} .d6{transition-delay:.48s}
+
+/* ── ABOUT / TRUST SECTION ─────────────────────────────────────────── */
+#about { padding: 9rem 0; background: var(--bg2); }
+.about-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center;
+}
+.about-text { padding-right: 2rem; }
+.about-text p {
+  font-size: 1rem; color: var(--white-dim); line-height: 1.85;
+  font-weight: 300; margin-bottom: 1.2rem;
+}
+.about-features {
+  margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1rem;
+}
+.about-feat {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: 1rem 1.2rem;
+  background: linear-gradient(135deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  border-left: 2px solid var(--gold);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.04),
+    0 4px 12px rgba(0,0,0,.3);
+  transition: transform .3s, box-shadow .3s;
+  position: relative; overflow: hidden;
+}
+.about-feat::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 40%);
+}
+.about-feat:hover {
+  transform: translateX(4px);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 6px 20px rgba(255,215,0,.12);
+}
+.about-feat-ico {
+  width: 28px; height: 28px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold);
+}
+.about-feat-ico svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.6; }
+.about-feat-text { font-size: .9rem; color: var(--white); line-height: 1.55; }
+.about-feat-text strong { color: var(--gold); font-weight: 500; }
+
+.about-visual {
+  position: relative;
+  perspective: 1200px;
+}
+.about-visual-img {
+  width: 100%; aspect-ratio: 1/1.2;
+  background-size: cover; background-position: center;
+  border: 1px solid rgba(255,215,0,.22);
+  position: relative; overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.08);
+}
+.about-visual-img::after {
+  content: ''; position: absolute; inset: 0;
+  background:
+    linear-gradient(135deg, transparent 0%, transparent 40%, rgba(255,215,0,.08) 100%),
+    linear-gradient(135deg, rgba(255,255,255,.08) 0%, transparent 30%);
+}
+.about-gst-tag {
+  position: absolute; bottom: -20px; left: -20px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  color: #3a2800;
+  padding: 1rem 1.5rem;
+  font-family: var(--font-mono); font-size: .7rem;
+  letter-spacing: .15em; font-weight: 600;
+  box-shadow: 0 12px 40px rgba(255,215,0,.35), inset 0 1px 0 rgba(255,255,255,.5);
+  z-index: 2;
+  animation: shineMove 5s ease-in-out infinite;
+}
+.about-gst-tag-lbl {
+  display: block; font-size: .55rem; letter-spacing: .25em;
+  opacity: .7; margin-bottom: .3rem;
+}
+
+/* ── PRODUCT CATEGORIES — HORIZONTAL SCROLL ───────────────────────── */
+#products { background: var(--bg); position: relative; }
+.products-sticky-outer { height: 500vh; position: relative; }
+.products-sticky {
+  position: sticky; top: 0; height: 100vh; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.products-header {
+  padding: 0 3.5rem; margin-bottom: 2rem; position: relative; z-index: 2;
+}
+.products-track-wrap { overflow: hidden; position: relative; }
+.products-track {
+  display: flex; gap: 2px;
+  will-change: transform;
+}
+.pc {
+  flex: 0 0 min(440px, 32vw); min-width: 280px;
+  height: 60vh; min-height: 460px;
+  background: var(--surface-solid);
+  position: relative; overflow: hidden; cursor: none;
+  transition: transform .2s ease;
+  transform: perspective(900px) rotateY(0deg);
+  box-shadow: 0 30px 60px rgba(0,0,0,.4);
+}
+.pc::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 3;
+  background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, transparent 30%, transparent 70%, rgba(255,215,0,0.04) 100%);
+}
+.pc-img {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  transition: transform .6s ease;
+  filter: brightness(.9);
+}
+.pc:hover .pc-img { transform: scale(1.07); filter: brightness(1); }
+.pc-veil {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(8,8,8,.98) 0%, rgba(8,8,8,.35) 55%, rgba(8,8,8,.1) 100%);
+}
+.pc-border {
+  position: absolute; inset: 0; border: 1px solid rgba(255,215,0,.08);
+  transition: border-color .4s;
+}
+.pc:hover .pc-border { border-color: rgba(255,215,0,.3); }
+.pc-content {
+  position: absolute; bottom: 0; left: 0; right: 0; padding: 2.5rem 2.2rem;
+}
+.pc-num {
+  font-family: var(--font-mono); font-size: .58rem;
+  color: var(--gold); letter-spacing: .25em; margin-bottom: 1rem;
+}
+.pc-name {
+  font-family: var(--font-display); font-size: 1.9rem;
+  color: var(--white); margin-bottom: .6rem; letter-spacing: .04em;
+}
+.pc-desc { font-size: .82rem; color: var(--white-dim); line-height: 1.55; margin-bottom: 1.2rem; }
+.pc-items {
+  font-family: var(--font-mono); font-size: .58rem;
+  color: var(--gold3); letter-spacing: .12em; line-height: 1.6;
+  border-top: 1px solid rgba(255,215,0,.1); padding-top: 1rem;
+}
+.pc-arrow {
+  position: absolute; top: 1.5rem; right: 1.5rem;
+  width: 38px; height: 38px;
+  background: linear-gradient(145deg, rgba(255,215,0,.18) 0%, rgba(255,215,0,.04) 100%);
+  border: 1px solid rgba(255,215,0,.35);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold);
+  font-size: 1rem; z-index: 4;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.1);
+  transition: background .3s, transform .3s, box-shadow .3s;
+}
+.pc:hover .pc-arrow {
+  background: var(--gold-grad); color: #3a2800; transform: rotate(45deg);
+  box-shadow: 0 4px 16px rgba(255,215,0,.4), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.products-progress {
+  margin: 1.5rem 3.5rem 0;
+  height: 1px; background: rgba(255,215,0,.1); position: relative;
+}
+.products-progress-fill {
+  height: 100%; background: linear-gradient(90deg, var(--gold3), var(--gold));
+  transform-origin: left; transition: width .05s linear;
+}
+
+/* ═══════════════════════════ GALLERY ═══════════════════════════════ */
+#gallery { padding: 9rem 0 7rem; background: var(--bg2); overflow: hidden; position: relative; }
+
+/* MARQUEE STRIP */
+.gal-marquee {
+  position: relative; overflow: hidden;
+  height: 60px; margin-top: 3rem; margin-bottom: 2rem;
+  border-top: 1px solid rgba(255,215,0,.12);
+  border-bottom: 1px solid rgba(255,215,0,.12);
+  background: linear-gradient(180deg, rgba(20,20,20,.4) 0%, rgba(8,8,8,.4) 100%);
+}
+.gal-marquee::before, .gal-marquee::after {
+  content: ''; position: absolute; top: 0; bottom: 0; width: 100px; z-index: 2;
+  pointer-events: none;
+}
+.gal-marquee::before { left: 0; background: linear-gradient(90deg, var(--bg2), transparent); }
+.gal-marquee::after  { right: 0; background: linear-gradient(-90deg, var(--bg2), transparent); }
+.gal-marquee-track {
+  display: flex; gap: 3rem; align-items: center;
+  white-space: nowrap; height: 100%;
+  animation: marquee 40s linear infinite;
+}
+.gal-marquee-item {
+  font-family: var(--font-display); font-size: 1.6rem;
+  letter-spacing: .04em;
+  background: var(--gold-grad); background-size: 200% 200%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex; align-items: center; gap: 3rem;
+  filter: drop-shadow(0 0 8px rgba(255,215,0,.15));
+}
+.gal-marquee-item::after {
+  content: '◆'; color: var(--gold); font-size: .8rem;
+  -webkit-text-fill-color: var(--gold); opacity: .5;
+}
+@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+/* CATEGORY FILTER CHIPS */
+.gal-filters {
+  display: flex; flex-wrap: wrap; gap: 2px;
+  justify-content: center;
+  margin-bottom: 3rem;
+  padding: 0 3.5rem;
+}
+.gal-chip {
+  font-family: var(--font-mono); font-size: .65rem;
+  letter-spacing: .18em; text-transform: uppercase;
+  background: linear-gradient(145deg, rgba(20,20,20,.95) 0%, rgba(13,13,13,.95) 100%);
+  color: var(--white-dim);
+  padding: .85rem 1.6rem; cursor: none;
+  border: 1px solid rgba(255,215,0,.08);
+  transition: color .3s, background .3s, border-color .3s, box-shadow .3s;
+  display: inline-flex; align-items: center; gap: .55rem;
+  position: relative; overflow: hidden;
+}
+.gal-chip-count {
+  font-size: .6rem; color: var(--white-muted);
+  background: rgba(255,215,0,.06);
+  padding: .1rem .45rem;
+  transition: color .3s, background .3s;
+}
+.gal-chip:hover { color: var(--white); border-color: rgba(255,215,0,.25); }
+.gal-chip.on {
+  background: var(--gold-grad); background-size: 200% 200%;
+  color: #3a2800; font-weight: 600;
+  border-color: var(--gold);
+  box-shadow: 0 4px 18px rgba(255,215,0,.3), inset 0 1px 0 rgba(255,255,255,.4);
+  animation: shineMove 4s ease-in-out infinite;
+}
+.gal-chip.on .gal-chip-count { background: rgba(0,0,0,.2); color: #3a2800; }
+
+/* BENTO GRID */
+.gal-bento {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: 110px;
+  gap: 6px;
+  padding: 0 3.5rem;
+}
+.gi {
+  position: relative; overflow: hidden;
+  background: var(--surface-solid);
+  cursor: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,.4);
+  transition: opacity .5s ease, transform .5s ease, filter .5s ease;
+  grid-column: span 3; grid-row: span 2;
+}
+.gi[data-size="lg"]  { grid-column: span 4; grid-row: span 3; }
+.gi[data-size="xl"]  { grid-column: span 6; grid-row: span 3; }
+.gi[data-size="tall"]{ grid-column: span 3; grid-row: span 4; }
+.gi[data-size="wide"]{ grid-column: span 6; grid-row: span 2; }
+.gi.dim { opacity: .12; filter: grayscale(.8) blur(2px); pointer-events: none; transform: scale(.98); }
+.gi::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 2;
+  background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, transparent 25%);
+}
+.gi-img {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  transition: transform .8s cubic-bezier(.2,.6,.2,1);
+  filter: brightness(.85);
+}
+.gi:hover .gi-img { transform: scale(1.12); filter: brightness(1.05); }
+.gi-overlay {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(to top, rgba(5,5,5,.95) 0%, rgba(5,5,5,.15) 55%, transparent 100%);
+  opacity: .7; transition: opacity .4s;
+}
+.gi:hover .gi-overlay { opacity: 1; }
+.gi-border {
+  position: absolute; inset: 0; z-index: 2;
+  border: 1px solid rgba(255,215,0,.08);
+  transition: border-color .4s;
+  pointer-events: none;
+}
+.gi:hover .gi-border { border-color: rgba(255,215,0,.4); }
+
+.gi-cat {
+  position: absolute; top: 1rem; left: 1rem; z-index: 3;
+  font-family: var(--font-mono); font-size: .54rem;
+  letter-spacing: .18em; text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(8,8,8,.7);
+  backdrop-filter: blur(6px);
+  padding: .3rem .65rem;
+  border: 1px solid rgba(255,215,0,.18);
+  opacity: 0; transform: translateY(-6px);
+  transition: opacity .35s, transform .35s;
+}
+.gi:hover .gi-cat { opacity: 1; transform: none; }
+
+.gi-info {
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 3;
+  padding: 1.2rem 1.3rem;
+  transform: translateY(8px); opacity: 0;
+  transition: opacity .4s, transform .4s;
+}
+.gi:hover .gi-info { opacity: 1; transform: none; }
+.gi-title {
+  font-family: var(--font-display); font-size: 1.1rem;
+  letter-spacing: .04em; color: var(--white);
+  margin-bottom: .25rem;
+}
+.gi-spec {
+  font-family: var(--font-mono); font-size: .55rem;
+  letter-spacing: .15em; color: var(--gold3);
+}
+
+.gi-expand {
+  position: absolute; top: 1rem; right: 1rem; z-index: 3;
+  width: 32px; height: 32px;
+  background: rgba(8,8,8,.7); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,215,0,.18);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-size: .8rem;
+  opacity: 0; transform: scale(.7);
+  transition: opacity .35s, transform .35s, background .3s;
+}
+.gi:hover .gi-expand { opacity: 1; transform: scale(1); }
+.gi-expand:hover { background: var(--gold); color: var(--bg); }
+
+/* LIGHTBOX */
+.lb-bg {
+  position: fixed; inset: 0; z-index: 10000;
+  background: rgba(5,5,5,.95);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity .3s;
+  padding: 3rem;
+}
+.lb-bg.open { opacity: 1; pointer-events: all; }
+.lb-box {
+  position: relative; max-width: 1100px; width: 100%;
+  display: grid; grid-template-columns: 1.5fr 1fr; gap: 2px;
+  background: var(--bg);
+  border: 1px solid rgba(255,215,0,.15);
+  box-shadow: 0 30px 80px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.05);
+  max-height: 80vh;
+  transform: translateY(40px); transition: transform .4s;
+}
+.lb-bg.open .lb-box { transform: none; }
+.lb-img {
+  background: var(--surface-solid);
+  background-size: contain; background-repeat: no-repeat; background-position: center;
+  min-height: 500px;
+  position: relative;
+}
+.lb-img::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 30%);
+}
+.lb-info {
+  background: linear-gradient(160deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 2.5rem 2.2rem;
+  display: flex; flex-direction: column;
+  position: relative; overflow: hidden;
+}
+.lb-info::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  animation: shineMove 4s ease-in-out infinite;
+}
+.lb-cat {
+  font-family: var(--font-mono); font-size: .6rem;
+  letter-spacing: .22em; color: var(--gold); margin-bottom: 1rem;
+}
+.lb-title {
+  font-family: var(--font-display); font-size: 2rem;
+  color: var(--white); letter-spacing: .03em; margin-bottom: 1rem;
+  line-height: 1.05;
+}
+.lb-desc { font-size: .9rem; color: var(--white-dim); line-height: 1.7; margin-bottom: 1.5rem; }
+.lb-specs { display: flex; flex-direction: column; gap: 1rem; margin-top: auto; padding-top: 1.5rem; border-top: 1px solid rgba(255,215,0,.1); }
+.lb-spec-row {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.lb-spec-lbl {
+  font-family: var(--font-mono); font-size: .55rem;
+  letter-spacing: .2em; color: var(--white-muted); text-transform: uppercase;
+}
+.lb-spec-val {
+  font-family: var(--font-mono); font-size: .72rem;
+  color: var(--gold); letter-spacing: .1em;
+}
+.lb-counter {
+  font-family: var(--font-mono); font-size: .58rem;
+  letter-spacing: .2em; color: var(--white-muted);
+  margin-top: 1.2rem;
+}
+.lb-close {
+  position: absolute; top: 1rem; right: 1rem; z-index: 5;
+  width: 40px; height: 40px;
+  background: rgba(8,8,8,.7); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,215,0,.2);
+  color: var(--white); font-size: 1.1rem; cursor: none;
+  display: flex; align-items: center; justify-content: center;
+  transition: background .3s, transform .3s;
+}
+.lb-close:hover { background: var(--gold); color: var(--bg); transform: rotate(90deg); }
+.lb-nav {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 50px; height: 50px;
+  background: rgba(8,8,8,.7); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,215,0,.2);
+  color: var(--gold); font-size: 1.4rem; cursor: none;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 5;
+  transition: background .3s, transform .3s;
+}
+.lb-nav:hover { background: var(--gold); color: var(--bg); }
+.lb-nav.prev { left: -70px; }
+.lb-nav.next { right: -70px; }
+.lb-nav.prev:hover { transform: translateY(-50%) translateX(-3px); background: var(--gold); color: var(--bg); }
+.lb-nav.next:hover { transform: translateY(-50%) translateX(3px); background: var(--gold); color: var(--bg); }
+
+@media (max-width: 1200px) {
+  .lb-nav.prev { left: 10px; }
+  .lb-nav.next { right: 10px; }
+}
+@media (max-width: 800px) {
+  .lb-box { grid-template-columns: 1fr; max-height: 90vh; overflow-y: auto; }
+  .lb-img { min-height: 320px; }
+}
+
+/* ── VIDEO DIVIDERS ─────────────────────────────────────────────────── */
+.vdiv { position: relative; height: 72vh; overflow: hidden; }
+.vdiv video { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); }
+.vdiv-veil {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, rgba(8,8,8,1) 0%, rgba(8,8,8,0.15) 25%, rgba(8,8,8,0.15) 75%, rgba(8,8,8,1) 100%);
+}
+.vdiv-text {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  padding: 0 2rem;
+}
+.vdiv-quote {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 5rem);
+  color: var(--white); text-align: center;
+  max-width: 1000px; line-height: 1.0;
+  text-shadow: 0 0 80px rgba(0,0,0,.9);
+  letter-spacing: .03em;
+}
+.vdiv-quote .g { color: var(--gold); }
+
+/* ── INDUSTRIES ─────────────────────────────────────────────────────── */
+#industries { padding: 9rem 0; background: var(--bg); }
+.ind-grid {
+  display: grid; grid-template-columns: repeat(5,1fr); gap: 2px; margin-top: 4rem;
+}
+.ind-card {
+  position: relative; overflow: hidden;
+  aspect-ratio: 2/3; cursor: none;
+  background: var(--surface);
+  transform: perspective(900px) rotateX(0) rotateY(0);
+  transition: transform .18s ease;
+}
+.ind-bg {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 5rem;
+  background: var(--surface2);
+  transition: transform .6s ease;
+}
+.ind-card:hover .ind-bg { transform: scale(1.08); }
+.ind-veil {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(8,8,8,.97) 0%, rgba(8,8,8,.25) 100%);
+}
+.ind-content {
+  position: absolute; bottom: 0; left: 0; right: 0; padding: 1.8rem 1.4rem;
+}
+.ind-num {
+  font-family: var(--font-mono); font-size: .55rem;
+  color: var(--white-muted); letter-spacing: .2em; margin-bottom: .5rem;
+}
+.ind-name {
+  font-family: var(--font-display); font-size: 1.2rem;
+  color: var(--white); margin-bottom: .4rem; letter-spacing: .04em;
+}
+.ind-desc { font-size: .74rem; color: var(--white-dim); line-height: 1.55; }
+
+/* ── WHY US ─────────────────────────────────────────────────────────── */
+#why { padding: 9rem 0; background: var(--bg2); }
+.why-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-top: 4rem;
+}
+.why-card {
+  background: linear-gradient(160deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 3rem 2.5rem;
+  position: relative; overflow: hidden;
+  transition: transform .2s ease, background .3s, box-shadow .4s;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 8px 24px rgba(0,0,0,.3);
+}
+.why-card::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, transparent 30%);
+}
+.why-card::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  transform: scaleX(0); transform-origin: left; transition: transform .4s;
+}
+.why-card:hover::after { transform: scaleX(1); animation: shineMove 3s ease infinite; }
+.why-card:hover {
+  background: linear-gradient(160deg, rgba(34,34,34,.95) 0%, rgba(18,18,18,.95) 100%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 12px 36px rgba(255,215,0,.1);
+}
+.why-num {
+  font-family: var(--font-display); font-size: 3rem;
+  background: var(--gold-grad);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1; margin-bottom: 1.5rem;
+  letter-spacing: .02em;
+  filter: drop-shadow(0 2px 20px rgba(255,215,0,.2));
+  animation: shineMove 6s ease-in-out infinite;
+  position: relative; z-index: 1;
+}
+.why-title {
+  font-family: var(--font-display); font-size: 1.4rem;
+  color: var(--white); margin-bottom: 1rem; letter-spacing: .03em;
+}
+.why-text { font-size: .88rem; color: var(--white-dim); line-height: 1.7; }
+
+/* ── FACTORY VIDEOS ─────────────────────────────────────────────────── */
+#factory { padding: 9rem 0; background: var(--bg); }
+.fac-grid {
+  display: grid; grid-template-columns: 2fr 1fr; gap: 2px;
+  margin-top: 4rem; height: 600px;
+}
+.fac-main { overflow: hidden; position: relative; }
+.fac-main video { width: 100%; height: 100%; object-fit: cover; }
+.fac-side { display: grid; grid-template-rows: 1fr 1fr; gap: 2px; }
+.fac-sub { overflow: hidden; position: relative; background: var(--surface); }
+.fac-sub video { width: 100%; height: 100%; object-fit: cover; }
+.fac-lbl {
+  position: absolute; bottom: 1rem; left: 1rem;
+  font-family: var(--font-mono); font-size: .58rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  color: var(--gold); background: rgba(8,8,8,.85); padding: .35rem .8rem;
+}
+
+/* ── TESTIMONIALS / FEEDBACK ─────────────────────────────────────── */
+#feedback { padding: 9rem 0; background: var(--bg2); position: relative; }
+.fb-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 5rem;
+  margin-top: 5rem; align-items: start;
+}
+.fb-testimonials { display: flex; flex-direction: column; gap: 2px; }
+.fb-card {
+  background: linear-gradient(150deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 2.5rem;
+  position: relative; border-left: 2px solid var(--gold);
+  transition: border-color .3s, background .3s, box-shadow .4s, transform .3s;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 6px 20px rgba(0,0,0,.3);
+  overflow: hidden;
+}
+.fb-card::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 40%);
+}
+.fb-card:hover {
+  border-color: var(--gold-lt);
+  transform: translateX(4px);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.06), 0 12px 32px rgba(255,215,0,.12);
+}
+.fb-quote-ico {
+  font-family: var(--font-display); font-size: 4rem;
+  background: var(--gold-grad); background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: .5; margin-bottom: 1rem;
+  opacity: .8;
+  filter: drop-shadow(0 0 20px rgba(255,215,0,.3));
+}
+.fb-text {
+  font-size: 1rem; color: var(--white); line-height: 1.7; font-weight: 300;
+  margin-bottom: 1.5rem;
+}
+.fb-author {
+  display: flex; align-items: center; gap: 1rem;
+  padding-top: 1rem; border-top: 1px solid rgba(255,215,0,.08);
+}
+.fb-author-avatar {
+  width: 42px; height: 42px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  color: #3a2800;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 1rem; letter-spacing: .04em;
+  font-weight: 600;
+  box-shadow: 0 4px 14px rgba(255,215,0,.3), inset 0 1px 0 rgba(255,255,255,.4);
+}
+.fb-author-name { font-size: .95rem; color: var(--white); font-weight: 500; }
+.fb-author-co { font-family: var(--font-mono); font-size: .62rem; color: var(--gold); letter-spacing: .15em; margin-top: .15rem; }
+.fb-stars { display: flex; gap: 3px; margin-bottom: .8rem; color: var(--gold); font-size: .9rem; }
+
+/* Feedback form */
+.fb-form-wrap {
+  background: linear-gradient(160deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 3rem;
+  position: relative;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 16px 48px rgba(0,0,0,.4);
+  overflow: hidden;
+}
+.fb-form-wrap::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  animation: shineMove 5s ease-in-out infinite;
+}
+.fb-form-wrap::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 35%);
+}
+.fb-form-title {
+  font-family: var(--font-display); font-size: 1.8rem;
+  color: var(--white); letter-spacing: .03em; margin-bottom: .5rem;
+}
+.fb-form-sub {
+  font-size: .9rem; color: var(--white-dim); line-height: 1.6;
+  margin-bottom: 2rem;
+}
+.fb-form { display: flex; flex-direction: column; gap: 2px; }
+.fb-form-field {
+  background: var(--bg); position: relative;
+}
+.fb-form-field input,
+.fb-form-field textarea {
+  width: 100%; background: var(--bg); border: none;
+  border-bottom: 1px solid rgba(255,215,0,.1);
+  color: var(--white); font-family: var(--font-body); font-size: .92rem;
+  padding: .7rem 1rem 1rem; outline: none;
+  transition: border-color .3s, background .3s;
+}
+.fb-form-field input:focus,
+.fb-form-field textarea:focus { border-bottom-color: var(--gold); background: var(--bg2); }
+.fb-form-field textarea { resize: vertical; min-height: 100px; }
+.fb-form-lbl {
+  font-family: var(--font-mono); font-size: .56rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  color: var(--white-muted); padding: .7rem 1rem 0;
+  background: var(--bg); display: block;
+}
+.fb-rating-row {
+  background: var(--bg); padding: 1rem;
+  display: flex; align-items: center; gap: 1rem;
+}
+.fb-rating-lbl {
+  font-family: var(--font-mono); font-size: .58rem;
+  letter-spacing: .18em; text-transform: uppercase; color: var(--white-muted);
+}
+.fb-rating { display: flex; gap: 4px; }
+.fb-rating-star {
+  font-size: 1.3rem; color: var(--white-muted); cursor: none;
+  transition: color .2s, transform .2s;
+}
+.fb-rating-star.on { color: var(--gold); }
+.fb-rating-star:hover { transform: scale(1.15); }
+.fb-form-submit {
+  font-family: var(--font-mono); font-size: .72rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  background: var(--gold-grad); background-size: 200% 200%;
+  color: #3a2800; font-weight: 600;
+  border: none; padding: 1.1rem 2.5rem; cursor: none;
+  align-self: flex-start; transition: box-shadow .3s, transform .2s, background-position .4s;
+  margin-top: 1rem;
+  box-shadow: 0 6px 22px rgba(255,215,0,.3), inset 0 1px 0 rgba(255,255,255,.45);
+  position: relative; overflow: hidden;
+}
+.fb-form-submit::after {
+  content: ''; position: absolute; top: 0; left: -100%;
+  width: 50%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+  transition: left .7s;
+}
+.fb-form-submit:hover::after { left: 150%; }
+.fb-form-submit:hover {
+  box-shadow: 0 10px 38px var(--gold-glow), inset 0 1px 0 rgba(255,255,255,.6);
+  transform: translateY(-3px); background-position: 100% 50%;
+}
+
+/* ── CONTACT ────────────────────────────────────────────────────────── */
+#contact { padding: 9rem 0; background: var(--bg); position: relative; }
+.con-grid {
+  display: grid; grid-template-columns: 1.1fr 1fr; gap: 4rem; margin-top: 5rem;
+}
+.con-info-row {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 2px;
+}
+.con-info-block {
+  background: linear-gradient(150deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 2.2rem;
+  position: relative; border-top: 1.5px solid var(--gold);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 6px 20px rgba(0,0,0,.3);
+  overflow: hidden;
+}
+.con-info-block::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 40%);
+}
+.con-info-ttl {
+  font-family: var(--font-mono); font-size: .6rem;
+  letter-spacing: .25em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 1rem;
+}
+.con-info-val { font-size: 1rem; color: var(--white); line-height: 1.65; font-weight: 400; }
+.con-info-val a { color: var(--white); text-decoration: none; transition: color .2s; }
+.con-info-val a:hover { color: var(--gold); }
+
+.con-addresses {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
+}
+.con-addr {
+  background: linear-gradient(150deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 2.2rem;
+  border-top: 1.5px solid var(--gold);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 6px 20px rgba(0,0,0,.3);
+  position: relative; overflow: hidden;
+}
+.con-addr::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 40%);
+}
+.con-addr-ttl {
+  font-family: var(--font-mono); font-size: .6rem;
+  letter-spacing: .25em; color: var(--gold); margin-bottom: 1rem;
+}
+.con-addr-val {
+  font-size: .9rem; color: var(--white-dim); line-height: 1.7;
+}
+
+.con-form-side { display: flex; flex-direction: column; }
+.con-form-card {
+  background: linear-gradient(160deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 3rem;
+  position: relative;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 16px 48px rgba(0,0,0,.4);
+  overflow: hidden;
+}
+.con-form-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  animation: shineMove 5s ease-in-out infinite;
+}
+.con-form-card::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 35%);
+}
+.con-form-title {
+  font-family: var(--font-display); font-size: 1.8rem;
+  color: var(--white); letter-spacing: .03em; margin-bottom: 2rem;
+}
+.con-form { display: flex; flex-direction: column; gap: 2px; }
+.con-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+.con-f { position: relative; }
+.con-f input, .con-f select, .con-f textarea {
+  width: 100%; background: var(--bg); border: none;
+  border-bottom: 1px solid rgba(255,215,0,.1);
+  color: var(--white); font-family: var(--font-body); font-size: .9rem;
+  padding: .65rem 1rem .9rem; outline: none;
+  transition: border-color .3s, background .3s;
+}
+.con-f input:focus, .con-f select:focus, .con-f textarea:focus {
+  border-bottom-color: var(--gold); background: var(--bg2);
+}
+.con-f select option { background: var(--surface); }
+.con-f textarea { resize: vertical; min-height: 90px; }
+.con-f-lbl {
+  font-family: var(--font-mono); font-size: .56rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  color: var(--white-muted); padding: .65rem 1rem 0;
+  background: var(--bg); display: block;
+}
+.con-f-full { grid-column: 1 / -1; }
+.con-submit {
+  font-family: var(--font-mono); font-size: .72rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  background: var(--gold-grad); background-size: 200% 200%;
+  color: #3a2800; font-weight: 600;
+  border: none; padding: 1.1rem 2.5rem; cursor: none;
+  align-self: flex-start; transition: box-shadow .3s, transform .2s, background-position .4s;
+  margin-top: 1rem;
+  box-shadow: 0 6px 22px rgba(255,215,0,.3), inset 0 1px 0 rgba(255,255,255,.45);
+  position: relative; overflow: hidden;
+}
+.con-submit::after {
+  content: ''; position: absolute; top: 0; left: -100%;
+  width: 50%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+  transition: left .7s;
+}
+.con-submit:hover::after { left: 150%; }
+.con-submit:hover {
+  box-shadow: 0 10px 38px var(--gold-glow), inset 0 1px 0 rgba(255,255,255,.6);
+  transform: translateY(-3px); background-position: 100% 50%;
+}
+
+/* ── FOOTER ─────────────────────────────────────────────────────────── */
+footer {
+  background: linear-gradient(180deg, var(--surface-solid) 0%, var(--bg) 100%);
+  border-top: 1px solid rgba(255,215,0,.12);
+  padding: 5rem 0 2rem;
+  position: relative;
+}
+footer::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: .6;
+}
+.foot-grid {
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 4rem; margin-bottom: 4rem;
+}
+.foot-logo {
+  font-family: var(--font-display); font-size: 1.7rem;
+  color: var(--white); margin-bottom: 1rem; letter-spacing: .04em;
+}
+.foot-logo span { color: var(--gold); }
+.foot-desc { font-size: .84rem; color: var(--white-dim); line-height: 1.7; max-width: 320px; margin-bottom: 1.5rem; }
+.foot-gst {
+  font-family: var(--font-mono); font-size: .7rem; letter-spacing: .15em;
+  color: var(--gold);
+  background: linear-gradient(135deg, rgba(255,215,0,.14) 0%, rgba(255,215,0,.04) 100%);
+  padding: .55rem .9rem; border-left: 2px solid var(--gold);
+  display: inline-block;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
+}
+.foot-gst-lbl {
+  display: block; font-size: .55rem;
+  color: var(--white-muted); letter-spacing: .25em; margin-bottom: .2rem;
+}
+.foot-col-ttl {
+  font-family: var(--font-mono); font-size: .62rem;
+  letter-spacing: .22em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 1.4rem;
+}
+.foot-links { list-style: none; display: flex; flex-direction: column; gap: .7rem; }
+.foot-links a { font-size: .84rem; color: var(--white-dim); text-decoration: none; transition: color .2s; }
+.foot-links a:hover { color: var(--white); }
+.foot-contact-row { font-size: .85rem; color: var(--white-dim); line-height: 1.7; }
+.foot-contact-row strong { color: var(--gold); font-weight: 500; }
+.foot-bottom {
+  border-top: 1px solid rgba(255,215,0,.06); padding-top: 2rem;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+}
+.foot-copy { font-family: var(--font-mono); font-size: .6rem; color: var(--white-muted); letter-spacing: .1em; }
+.foot-tag { font-family: var(--font-mono); font-size: .6rem; color: var(--gold3); letter-spacing: .18em; }
+
+/* ── KEYFRAMES ──────────────────────────────────────────────────────── */
+@keyframes fadeUp { to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn { to { opacity:1; } }
+@keyframes slideUp { to { transform:translateY(0); } }
+@keyframes pulse { 0%,100%{opacity:.5;transform:scaleY(1)} 50%{opacity:1;transform:scaleY(1.2)} }
+
+/* ── RESPONSIVE ─────────────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .hero-wrap { grid-template-columns: 1fr; gap: 3rem; }
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .fb-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .con-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .why-grid { grid-template-columns: 1fr 1fr; }
+  .ind-grid { grid-template-columns: repeat(3,1fr); }
+  .gallery-grid { grid-template-columns: repeat(3,1fr); }
+  .foot-grid { grid-template-columns: 1fr 1fr; }
+  .stats-row { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  #nav { padding: 1rem 1.5rem; }
+  .nav-links { display: none; }
+  .wrap { padding: 0 1.5rem; }
+  .hero-wrap { padding: 0 1.5rem; }
+  .ind-grid { grid-template-columns: 1fr 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .fac-grid { grid-template-columns: 1fr; height: auto; }
+  .con-info-row, .con-addresses, .con-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- CURSOR -->
+<div id="c-dot"></div>
+<div id="c-ring"></div>
+
+<!-- SCROLL PROGRESS -->
+<div id="sprogress"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">SHRI SAI <span>SYSTEMS</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#industries">Industries</a></li>
+    <li><a href="#feedback">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:+919360934945" class="nav-phone">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    9360934945
+  </a>
+</nav>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <video id="hero-vid" autoplay muted loop playsinline>
+    <source src="videos/hero.mp4" type="video/mp4"/>
+    <source src="videos/sora.mp4" type="video/mp4"/>
+  </video>
+  <div class="hero-veil"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-wrap">
+    <div>
+      <div class="hero-eyebrow">Engineered Foam Protection</div>
+      <h1 class="hero-h1">
+        <span class="line"><span class="word w1">TOTAL</span></span>
+        <span class="line"><span class="word w2 gold">PACKING</span></span>
+        <span class="line"><span class="word w3">SOLUTION</span></span>
+      </h1>
+      <p class="hero-sub">Custom-engineered ESD packaging, anti-static foam, corrugated PP boxes and protective packaging solutions for India's electronics, automotive and industrial manufacturing.</p>
+      <div class="hero-tags">
+        <span class="hero-tag">ESD Packaging</span>
+        <span class="hero-tag">Anti-Static Foam</span>
+        <span class="hero-tag">PP Corrugated Boxes</span>
+        <span class="hero-tag">Custom Inserts</span>
+        <span class="hero-tag">Made in Chennai</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#products" class="btn-gold">
+          View Products
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-outline">
+          Request Quote
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-card-title">// GET IN TOUCH</div>
+
+      <div class="hcc-row">
+        <div class="hcc-ico">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <div class="hcc-lbl">Phone</div>
+          <div class="hcc-val"><a href="tel:+919360934945">+91 9360934945</a> &nbsp;·&nbsp; <a href="tel:+919944057547">+91 9944057547</a></div>
+        </div>
+      </div>
+
+      <div class="hcc-row">
+        <div class="hcc-ico">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <div class="hcc-lbl">Email</div>
+          <div class="hcc-val"><a href="mailto:srisaisystems21@gmail.com">srisaisystems21@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="hcc-row">
+        <div class="hcc-ico">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <div class="hcc-lbl">Office &amp; Factory</div>
+          <div class="hcc-val">Poonamallee &amp; West Tambaram,<br/>Chennai, Tamil Nadu</div>
+        </div>
+      </div>
+
+      <div class="hcc-divider"></div>
+      <div class="hcc-gst">
+        <span class="hcc-gst-lbl">GSTIN</span>
+        33HZNPS4636B1Z5
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <div class="scroll-cue-line"></div>
+    <span class="scroll-cue-txt">Scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════════ STATS ═══════════════ -->
+<section id="stats">
+  <div class="stats-row">
+    <div class="stat rv d1">
+      <div class="stat-n"><span class="cu" data-t="500">0</span><span class="stat-u">+</span></div>
+      <div class="stat-l">Active Clients</div>
+    </div>
+    <div class="stat rv d2">
+      <div class="stat-n"><span class="cu" data-t="50">0</span><span class="stat-u">+</span></div>
+      <div class="stat-l">Product Variants</div>
+    </div>
+    <div class="stat rv d3">
+      <div class="stat-n"><span class="cu" data-t="12">0</span><span class="stat-u">+</span></div>
+      <div class="stat-l">Years in Business</div>
+    </div>
+    <div class="stat rv d4">
+      <div class="stat-n"><span class="cu" data-t="100">0</span><span class="stat-u">%</span></div>
+      <div class="stat-l">Customized Solutions</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-text rvl">
+        <div class="s-eye">// About Us</div>
+        <h2 class="s-title">A <span class="g">TOTAL</span><br/>PACKING<br/>PARTNER</h2>
+        <p>Shri Sai Systems is a Chennai-based manufacturer and supplier of complete ESD and protective packaging solutions, serving electronics, automotive, medical and industrial customers across South India.</p>
+        <p>From anti-static bubble bags and custom-cut foam inserts to corrugated PP bins and ESD trolleys — we design, manufacture and deliver packaging that protects what matters.</p>
+
+        <div class="about-features">
+          <div class="about-feat">
+            <div class="about-feat-ico">
+              <svg viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <div class="about-feat-text"><strong>GST Registered</strong> — Govt. of India Form GST REG-06 · GSTIN 33HZNPS4636B1Z5</div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-ico">
+              <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="about-feat-text"><strong>Office &amp; Factory in Chennai</strong> — Poonamallee office, West Tambaram factory</div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-ico">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div class="about-feat-text"><strong>Fast Lead Times</strong> — In-house manufacturing for custom orders</div>
+          </div>
+          <div class="about-feat">
+            <div class="about-feat-ico">
+              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div class="about-feat-text"><strong>Trusted by 500+ Customers</strong> — Repeat orders from leading manufacturers</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual rvr">
+        <div class="about-visual-img" style="background-image:url('images/foam-pink-4.jpg');"></div>
+        <div class="about-gst-tag">
+          <span class="about-gst-tag-lbl">GSTIN</span>
+          33HZNPS4636B1Z5
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ VIDEO DIVIDER 1 ═══════════════ -->
+<div class="vdiv">
+  <video autoplay muted loop playsinline>
+    <source src="videos/industrial1.mp4" type="video/mp4"/>
+    <source src="videos/sora.mp4" type="video/mp4"/>
+  </video>
+  <div class="vdiv-veil"></div>
+  <div class="vdiv-text">
+    <div class="vdiv-quote rv">Engineered for <span class="g">protection.</span><br/>Manufactured for scale.</div>
+  </div>
+</div>
+
+<!-- ═══════════════ PRODUCTS — HORIZONTAL SCROLL ═══════════════ -->
+<div id="products">
+  <div class="products-sticky-outer">
+    <div class="products-sticky">
+      <div class="products-header">
+        <div class="s-eye">// Product Categories</div>
+        <h2 class="s-title">SIX <span class="g">CATEGORIES.</span><br/>ONE STOP.</h2>
+        <p style="font-family:var(--font-mono);font-size:.62rem;color:var(--white-muted);letter-spacing:.15em;margin-top:.6rem;">SCROLL TO EXPLORE →</p>
+      </div>
+      <div class="products-track-wrap">
+        <div class="products-track" id="products-track">
+
+          <!-- 1. ESD Foam Inserts (Pink PU) -->
+          <div class="pc">
+            <div class="pc-img" style="background-image:url('images/foam-pink-4.jpg');"></div>
+            <div class="pc-veil"></div>
+            <div class="pc-border"></div>
+            <div class="pc-arrow">↗</div>
+            <div class="pc-content">
+              <div class="pc-num">// 01</div>
+              <div class="pc-name">ESD PINK<br/>FOAM INSERTS</div>
+              <div class="pc-desc">Anti-static pink PU foam — precision cut to your product geometry for safe transit of static-sensitive components.</div>
+              <div class="pc-items">PARTITION FOAM · FOAM TRAYS · PCB CARRIERS · CUSTOM CAVITIES</div>
+            </div>
+          </div>
+
+          <!-- 2. ESD Boxes & Bins -->
+          <div class="pc">
+            <div class="pc-img" style="background-image:url('images/esd-box-2.jpg');"></div>
+            <div class="pc-veil"></div>
+            <div class="pc-border"></div>
+            <div class="pc-arrow">↗</div>
+            <div class="pc-content">
+              <div class="pc-num">// 02</div>
+              <div class="pc-name">ESD BOXES<br/>&amp; BINS</div>
+              <div class="pc-desc">Corrugated PP ESD boxes with divider systems, caution-marked and ESD-safe for component handling and storage.</div>
+              <div class="pc-items">PCB BOXES · DIVIDED BINS · STORAGE TRAYS · DUSTBINS</div>
+            </div>
+          </div>
+
+          <!-- 3. EPE Foam -->
+          <div class="pc">
+            <div class="pc-img" style="background-image:url('images/foam-white-1.jpg');"></div>
+            <div class="pc-veil"></div>
+            <div class="pc-border"></div>
+            <div class="pc-arrow">↗</div>
+            <div class="pc-content">
+              <div class="pc-num">// 03</div>
+              <div class="pc-name">EPE FOAM<br/>PACKAGING</div>
+              <div class="pc-desc">Lightweight expanded polyethylene — common, anti-static and fireproof variants. Waterproof, perfect for electronic products.</div>
+              <div class="pc-items">SHEETS · ROLLS · MOLDED INSERTS · CUSTOM PROFILES</div>
+            </div>
+          </div>
+
+          <!-- 4. Bubble Bags & Anti-Static -->
+          <div class="pc">
+            <div class="pc-img" style="background-image:url('images/bag-bubble-1.jpg');"></div>
+            <div class="pc-veil"></div>
+            <div class="pc-border"></div>
+            <div class="pc-arrow">↗</div>
+            <div class="pc-content">
+              <div class="pc-num">// 04</div>
+              <div class="pc-name">BUBBLE BAGS<br/>&amp; POUCHES</div>
+              <div class="pc-desc">ESD pink bubble bags, anti-static shielding bags and custom bubble pouches. Available in any size and quantity.</div>
+              <div class="pc-items">PINK BUBBLE BAG · STATIC SHIELDING · BUBBLE POUCH · CUSTOMIZED</div>
+            </div>
+          </div>
+
+          <!-- 5. PP Corrugated Boxes -->
+          <div class="pc">
+            <div class="pc-img" style="background-image:url('images/pp-box-1.jpg');"></div>
+            <div class="pc-veil"></div>
+            <div class="pc-border"></div>
+            <div class="pc-arrow">↗</div>
+            <div class="pc-content">
+              <div class="pc-num">// 05</div>
+              <div class="pc-name">PP CORRUGATED<br/>BOXES &amp; BINS</div>
+              <div class="pc-desc">Reusable PP corrugated boxes in blue, green and custom colours. Lightweight, water-resistant and built to last.</div>
+              <div class="pc-items">PP BINS · STORAGE BOXES · LIDDED BOXES · COLLAPSIBLE</div>
+            </div>
+          </div>
+
+          <!-- 6. Carton Boxes & Trolleys -->
+          <div class="pc">
+            <div class="pc-img" style="background-image:url('images/trolley-1.jpg');"></div>
+            <div class="pc-veil"></div>
+            <div class="pc-border"></div>
+            <div class="pc-arrow">↗</div>
+            <div class="pc-content">
+              <div class="pc-num">// 06</div>
+              <div class="pc-name">CARTON BOXES<br/>&amp; TROLLEYS</div>
+              <div class="pc-desc">Printed carton boxes, ESD-marked packing boxes and ESD PCB Magazine Trolleys for shop-floor logistics.</div>
+              <div class="pc-items">PACKING CARTONS · PRINTED BOXES · PCB TROLLEYS · CUSTOM</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="products-progress">
+        <div class="products-progress-fill" id="products-prog-fill" style="width:0%"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ GALLERY ═══════════════ -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="rv">
+      <div class="s-eye">// Product Catalog</div>
+      <h2 class="s-title">EXPLORE THE<br/><span class="g">CATALOG.</span></h2>
+      <p class="s-sub rv d2">Every piece below is manufactured in-house and shipped to customers across India. Filter by category, click any image to inspect detail.</p>
+    </div>
+  </div>
+
+  <!-- Marquee strip -->
+  <div class="gal-marquee rv">
+    <div class="gal-marquee-track">
+      <span class="gal-marquee-item">ESD Pink Foam</span>
+      <span class="gal-marquee-item">PCB Carrier Boxes</span>
+      <span class="gal-marquee-item">EPE Foam Inserts</span>
+      <span class="gal-marquee-item">Anti-Static Bubble Bags</span>
+      <span class="gal-marquee-item">PP Corrugated Bins</span>
+      <span class="gal-marquee-item">Carton Boxes</span>
+      <span class="gal-marquee-item">ESD Trolleys</span>
+      <span class="gal-marquee-item">Custom Cavities</span>
+      <!-- duplicate for seamless loop -->
+      <span class="gal-marquee-item">ESD Pink Foam</span>
+      <span class="gal-marquee-item">PCB Carrier Boxes</span>
+      <span class="gal-marquee-item">EPE Foam Inserts</span>
+      <span class="gal-marquee-item">Anti-Static Bubble Bags</span>
+      <span class="gal-marquee-item">PP Corrugated Bins</span>
+      <span class="gal-marquee-item">Carton Boxes</span>
+      <span class="gal-marquee-item">ESD Trolleys</span>
+      <span class="gal-marquee-item">Custom Cavities</span>
+    </div>
+  </div>
+
+  <!-- Filter chips -->
+  <div class="gal-filters rv">
+    <button class="gal-chip on" data-filter="all">All <span class="gal-chip-count">31</span></button>
+    <button class="gal-chip" data-filter="esd-foam">ESD Pink Foam <span class="gal-chip-count">10</span></button>
+    <button class="gal-chip" data-filter="esd-box">ESD Boxes &amp; Bins <span class="gal-chip-count">8</span></button>
+    <button class="gal-chip" data-filter="epe">EPE Foam <span class="gal-chip-count">4</span></button>
+    <button class="gal-chip" data-filter="bag">Bubble Bags <span class="gal-chip-count">4</span></button>
+    <button class="gal-chip" data-filter="pp-box">PP Boxes <span class="gal-chip-count">5</span></button>
+    <button class="gal-chip" data-filter="carton">Carton &amp; Trolley <span class="gal-chip-count">3</span></button>
+  </div>
+
+  <!-- Bento grid -->
+  <div class="gal-bento" id="gal-bento">
+
+    <!-- ESD PINK FOAM ITEMS -->
+    <div class="gi" data-cat="esd-foam" data-size="lg"
+         data-title="Pink Foam · 16-Cavity PCB Tray"
+         data-desc="Anti-static pink PU foam with sixteen precision-cut cavities for transit of PCBs and electronic assemblies. Density tuned for shock absorption."
+         data-spec="Pink PU Foam · Custom Cavities · ESD-Safe"
+         data-img="images/foam-pink-3.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-3.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">16-Cavity Tray</div>
+        <div class="gi-spec">PCB CARRIER · ESD SAFE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam" data-size="tall"
+         data-title="Pink Foam · Custom Product Cavities"
+         data-desc="Custom-cut pink PU foam profiled to exact product geometry. Perfect for high-value electronics requiring zero-movement transit."
+         data-spec="Pink PU Foam · Custom Geometry"
+         data-img="images/foam-pink-4.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-4.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Custom Cavity Insert</div>
+        <div class="gi-spec">PROFILED · ANTI-STATIC</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam"
+         data-title="Pink Foam · PCB Slot Layout"
+         data-desc="Slot-style PCB layout in pink PU foam — fits standard PCB sizes for clean stack-and-go transit."
+         data-spec="Pink PU · PCB Slots"
+         data-img="images/foam-pink-7.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-7.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">PCB Slot Foam</div>
+        <div class="gi-spec">STANDARD SLOTS</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam"
+         data-title="Pink Foam · Partition Tray"
+         data-desc="Multi-compartment partition foam for organizing small parts during transit."
+         data-spec="Pink PU Foam · Partition Type"
+         data-img="images/foam-pink-1.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Partition Tray</div>
+        <div class="gi-spec">MULTI-COMPARTMENT</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam"
+         data-title="Pink Foam · Block Cavities"
+         data-desc="Heavy-density pink PU foam blocks with precision cavities for industrial use."
+         data-spec="Pink PU · Heavy Density"
+         data-img="images/foam-pink-2.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-2.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Block Insert</div>
+        <div class="gi-spec">HIGH DENSITY</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam" data-size="wide"
+         data-title="Pink Foam · Rectangular Insert"
+         data-desc="Large rectangular pink foam insert for high-volume product packaging."
+         data-spec="Pink PU · Large Format"
+         data-img="images/foam-pink-5.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-5.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Large Format Insert</div>
+        <div class="gi-spec">RECTANGULAR · CUSTOM</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam"
+         data-title="Pink Foam · Round Cavities"
+         data-desc="Round-profile foam for cylindrical product packaging like bottles and tubes."
+         data-spec="Pink PU · Round Profile"
+         data-img="images/foam-pink-6.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-6.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Round Cavity Foam</div>
+        <div class="gi-spec">CYLINDRICAL PROFILE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam"
+         data-title="Pink Foam · Component Holder"
+         data-desc="Specialized cavity foam for delicate component packaging."
+         data-spec="Pink PU · Custom"
+         data-img="images/foam-pink-8.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-8.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Component Holder</div>
+        <div class="gi-spec">DELICATE PARTS</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam"
+         data-title="Pink Foam · Layered Stack"
+         data-desc="Multi-layer stacked foam for bulk packaging of small components."
+         data-spec="Pink PU · Stacked Design"
+         data-img="images/foam-pink-9.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-pink-9.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Stacked Foam</div>
+        <div class="gi-spec">BULK PACKAGING</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-foam"
+         data-title="Mixed Foam Variants"
+         data-desc="Sample of various pink foam variants and densities we stock."
+         data-spec="Pink PU · Variants"
+         data-img="images/foam-mixed.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-mixed.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Pink Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Variants</div>
+        <div class="gi-spec">MULTIPLE DENSITIES</div>
+      </div>
+    </div>
+
+    <!-- ESD BOXES & BINS -->
+    <div class="gi" data-cat="esd-box" data-size="lg"
+         data-title="ESD Box · Pink Foam Insert"
+         data-desc="Corrugated PP ESD box with pink PU foam insert system. Caution-marked for ESD-sensitive components."
+         data-spec="PP Box · Pink Foam · ESD Marked"
+         data-img="images/esd-box-1.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Pink Foam ESD Box</div>
+        <div class="gi-spec">CAUTION MARKED · ESD</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-box"
+         data-title="ESD Box · PCB Carrier"
+         data-desc="PCB carrier with separator slots. Built for clean shop-floor handling."
+         data-spec="PP · PCB Slots"
+         data-img="images/esd-box-2.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-2.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">PCB Carrier</div>
+        <div class="gi-spec">SLOTTED · STACKABLE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-box"
+         data-title="ESD Bin · Open Top"
+         data-desc="Open-top ESD bin for shop-floor storage of finished components."
+         data-spec="PP · Open Top"
+         data-img="images/esd-box-3.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-3.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Open ESD Bin</div>
+        <div class="gi-spec">SHOP-FLOOR STORAGE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-box"
+         data-title="ESD Partition Trays"
+         data-desc="Multi-compartment ESD partition trays for sorted component handling."
+         data-spec="PP · Multi-Compartment"
+         data-img="images/esd-box-5.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-5.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Partition Trays</div>
+        <div class="gi-spec">SORTED HANDLING</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-box"
+         data-title="ESD Tray · Lidded"
+         data-desc="Lidded ESD tray for stacked storage of sensitive parts."
+         data-spec="PP · Lidded · Stackable"
+         data-img="images/esd-box-4.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-4.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Lidded ESD Tray</div>
+        <div class="gi-spec">STACKABLE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-box"
+         data-title="ESD Dustbin · Black"
+         data-desc="ESD-safe black dustbin for clean room environments."
+         data-spec="ESD Dustbin · Black"
+         data-img="images/esd-box-6.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-6.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">ESD Dustbin</div>
+        <div class="gi-spec">CLEAN ROOM SAFE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-box"
+         data-title="ESD Box · Compact"
+         data-desc="Compact ESD storage box for SMD components and small parts."
+         data-spec="PP · Compact · SMD"
+         data-img="images/esd-box-7.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-7.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Compact ESD Box</div>
+        <div class="gi-spec">SMD STORAGE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="esd-box"
+         data-title="ESD Box · Multi-Bay"
+         data-desc="Multi-bay ESD organizer for parts segregation during assembly."
+         data-spec="PP · Multi-Bay"
+         data-img="images/esd-box-8.jpg">
+      <div class="gi-img" style="background-image:url('images/esd-box-8.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">ESD Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Multi-Bay Organizer</div>
+        <div class="gi-spec">ASSEMBLY LINE</div>
+      </div>
+    </div>
+
+    <!-- EPE FOAM -->
+    <div class="gi" data-cat="epe" data-size="wide"
+         data-title="EPE Foam · Custom Insert"
+         data-desc="Lightweight expanded polyethylene foam — common, anti-static and fireproof variants available. Waterproof; perfect for electronic products."
+         data-spec="EPE · White · Waterproof"
+         data-img="images/foam-white-1.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-white-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">EPE Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">EPE Foam Insert</div>
+        <div class="gi-spec">WATERPROOF · LIGHTWEIGHT</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="epe"
+         data-title="EPE · Sheet Form"
+         data-desc="EPE foam sheet roll, cut-to-length for wrapping and packing."
+         data-spec="EPE Sheet · Roll Form"
+         data-img="images/foam-white-2.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-white-2.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">EPE Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">EPE Sheet</div>
+        <div class="gi-spec">ROLL FORMAT</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="epe"
+         data-title="EPE · Custom Profile"
+         data-desc="Profiled EPE foam for product-specific protection."
+         data-spec="EPE · Custom Cut"
+         data-img="images/foam-white-3.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-white-3.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">EPE Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Custom EPE</div>
+        <div class="gi-spec">PROFILED</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="epe"
+         data-title="EPE Overview"
+         data-desc="Range of EPE foam variants — fireproof, anti-static and common grades."
+         data-spec="EPE · 3 Variants"
+         data-img="images/foam-epe-overview.jpg">
+      <div class="gi-img" style="background-image:url('images/foam-epe-overview.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">EPE Foam</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">EPE Range</div>
+        <div class="gi-spec">3 VARIANTS</div>
+      </div>
+    </div>
+
+    <!-- BUBBLE BAGS -->
+    <div class="gi" data-cat="bag" data-size="tall"
+         data-title="ESD Pink Bubble Bag"
+         data-desc="Anti-static pink bubble bags — customised dimensions, available in any size and quantity. Perfect for electronic component shipping."
+         data-spec="Pink Bubble · ESD · Customised"
+         data-img="images/bag-bubble-1.jpg">
+      <div class="gi-img" style="background-image:url('images/bag-bubble-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">Bubble Bags</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">ESD Pink Bubble</div>
+        <div class="gi-spec">ANY SIZE · CUSTOMIZED</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="bag"
+         data-title="ESD Shielding Bag"
+         data-desc="Metalised static shielding bag for sensitive components. Faraday-cage style protection."
+         data-spec="Shielding · Foil · ESD"
+         data-img="images/bag-shielding-1.jpg">
+      <div class="gi-img" style="background-image:url('images/bag-shielding-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">Bubble Bags</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Shielding Bag</div>
+        <div class="gi-spec">METALISED</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="bag"
+         data-title="ESD Bubble Pouch"
+         data-desc="Sealed ESD bubble pouches for finished product shipping."
+         data-spec="Bubble Pouch · Sealed"
+         data-img="images/bag-bubble-2.jpg">
+      <div class="gi-img" style="background-image:url('images/bag-bubble-2.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">Bubble Bags</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Bubble Pouch</div>
+        <div class="gi-spec">SEALED</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="bag"
+         data-title="Anti-Static Shielding"
+         data-desc="Heavy-duty anti-static shielding bag for high-value components."
+         data-spec="Shielding · Heavy Duty"
+         data-img="images/bag-shielding-2.jpg">
+      <div class="gi-img" style="background-image:url('images/bag-shielding-2.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">Bubble Bags</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Heavy Shielding</div>
+        <div class="gi-spec">HIGH-VALUE PROTECTION</div>
+      </div>
+    </div>
+
+    <!-- PP CORRUGATED BOXES -->
+    <div class="gi" data-cat="pp-box" data-size="lg"
+         data-title="PP Corrugated Box · Blue"
+         data-desc="Heavy-duty blue PP corrugated box. Reusable, water-resistant and stackable."
+         data-spec="PP · Blue · 25&quot;×13&quot;×11&quot;"
+         data-img="images/pp-box-1.jpg">
+      <div class="gi-img" style="background-image:url('images/pp-box-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">PP Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Blue PP Box</div>
+        <div class="gi-spec">25"×13"×11" · STACKABLE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="pp-box"
+         data-title="PP Box · Green Lidded"
+         data-desc="Green lidded PP corrugated box for clean storage."
+         data-spec="PP · Green · Lidded"
+         data-img="images/pp-box-2.jpg">
+      <div class="gi-img" style="background-image:url('images/pp-box-2.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">PP Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Green Lidded Box</div>
+        <div class="gi-spec">CLEAN STORAGE</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="pp-box"
+         data-title="PP Bin · Open"
+         data-desc="Open-top PP bin for shop-floor logistics."
+         data-spec="PP · Open Top"
+         data-img="images/pp-box-3.jpg">
+      <div class="gi-img" style="background-image:url('images/pp-box-3.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">PP Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Open PP Bin</div>
+        <div class="gi-spec">LOGISTICS</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="pp-box"
+         data-title="PP Box · Custom"
+         data-desc="Custom-colour PP corrugated box."
+         data-spec="PP · Custom Color"
+         data-img="images/pp-box-4.jpg">
+      <div class="gi-img" style="background-image:url('images/pp-box-4.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">PP Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Custom Color Box</div>
+        <div class="gi-spec">BRANDED</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="pp-box"
+         data-title="PP Box · Sealed"
+         data-desc="Sealed PP corrugated box for secure transit."
+         data-spec="PP · Sealed"
+         data-img="images/pp-box-5.jpg">
+      <div class="gi-img" style="background-image:url('images/pp-box-5.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">PP Boxes</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Sealed PP Box</div>
+        <div class="gi-spec">SECURE TRANSIT</div>
+      </div>
+    </div>
+
+    <!-- CARTON & TROLLEYS -->
+    <div class="gi" data-cat="carton" data-size="tall"
+         data-title="ESD PCB Magazine Trolley"
+         data-desc="ESD-safe PCB magazine trolley for shop-floor logistics. Multi-level shelving with anti-static finish."
+         data-spec="ESD Trolley · Multi-Level"
+         data-img="images/trolley-1.jpg">
+      <div class="gi-img" style="background-image:url('images/trolley-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">Carton &amp; Trolley</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">PCB Trolley</div>
+        <div class="gi-spec">ESD · MULTI-LEVEL</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="carton"
+         data-title="Printed Carton Box"
+         data-desc="Custom printed carton boxes — your branding, our manufacturing."
+         data-spec="Carton · Custom Print"
+         data-img="images/carton-1.jpg">
+      <div class="gi-img" style="background-image:url('images/carton-1.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">Carton &amp; Trolley</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">Printed Carton</div>
+        <div class="gi-spec">CUSTOM BRANDING</div>
+      </div>
+    </div>
+
+    <div class="gi" data-cat="carton"
+         data-title="ESD Packing Carton"
+         data-desc="ESD-marked carton box for sensitive component shipping."
+         data-spec="Carton · ESD Marked"
+         data-img="images/carton-2.jpg">
+      <div class="gi-img" style="background-image:url('images/carton-2.jpg');"></div>
+      <div class="gi-overlay"></div><div class="gi-border"></div>
+      <div class="gi-cat">Carton &amp; Trolley</div>
+      <button class="gi-expand">↗</button>
+      <div class="gi-info">
+        <div class="gi-title">ESD Carton</div>
+        <div class="gi-spec">MARKED · SAFE</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lb-bg" id="lightbox" onclick="closeLB(event)">
+  <div class="lb-box">
+    <button class="lb-close" onclick="closeLB(true)">✕</button>
+    <button class="lb-nav prev" onclick="navLB(-1)">‹</button>
+    <button class="lb-nav next" onclick="navLB(1)">›</button>
+    <div class="lb-img" id="lb-img"></div>
+    <div class="lb-info">
+      <div class="lb-cat" id="lb-cat"></div>
+      <div class="lb-title" id="lb-title"></div>
+      <div class="lb-desc" id="lb-desc"></div>
+      <div class="lb-specs">
+        <div class="lb-spec-row"><span class="lb-spec-lbl">Specs</span><span class="lb-spec-val" id="lb-spec"></span></div>
+        <div class="lb-spec-row"><span class="lb-spec-lbl">Customizable</span><span class="lb-spec-val" style="color:var(--white);">ANY SIZE · ANY QTY</span></div>
+        <div class="lb-spec-row"><span class="lb-spec-lbl">Lead Time</span><span class="lb-spec-val" style="color:var(--white);">5–7 DAYS</span></div>
+      </div>
+      <div class="lb-counter" id="lb-counter"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ INDUSTRIES ═══════════════ -->
+<section id="industries">
+  <div class="wrap">
+    <div class="rv">
+      <div class="s-eye">// Industries Served</div>
+      <h2 class="s-title">BUILT FOR<br/>EVERY <span class="g">SECTOR</span>.</h2>
+    </div>
+
+    <div class="ind-grid">
+      <div class="ind-card rv3 d1">
+        <div class="ind-bg" style="background:linear-gradient(145deg,#0c0c0c,#0a1220);color:rgba(255,215,0,.18);">⬡</div>
+        <div class="ind-veil"></div>
+        <div class="ind-content">
+          <div class="ind-num">// 01</div>
+          <div class="ind-name">ELECTRONICS</div>
+          <div class="ind-desc">PCBs, semiconductors, displays &amp; sensitive components</div>
+        </div>
+      </div>
+      <div class="ind-card rv3 d2">
+        <div class="ind-bg" style="background:linear-gradient(145deg,#0c0c0c,#1a0d00);color:rgba(255,165,0,.18);">⚙</div>
+        <div class="ind-veil"></div>
+        <div class="ind-content">
+          <div class="ind-num">// 02</div>
+          <div class="ind-name">AUTOMOTIVE</div>
+          <div class="ind-desc">Sensors, ECUs, wiring harnesses &amp; drivetrain parts</div>
+        </div>
+      </div>
+      <div class="ind-card rv3 d3">
+        <div class="ind-bg" style="background:linear-gradient(145deg,#0c0c0c,#0a1a0e);color:rgba(255,215,0,.16);">✚</div>
+        <div class="ind-veil"></div>
+        <div class="ind-content">
+          <div class="ind-num">// 03</div>
+          <div class="ind-name">MEDICAL</div>
+          <div class="ind-desc">Devices, instruments &amp; diagnostic equipment</div>
+        </div>
+      </div>
+      <div class="ind-card rv3 d4">
+        <div class="ind-bg" style="background:linear-gradient(145deg,#0c0c0c,#1a1000);color:rgba(255,215,0,.16);">◈</div>
+        <div class="ind-veil"></div>
+        <div class="ind-content">
+          <div class="ind-num">// 04</div>
+          <div class="ind-name">INDUSTRIAL</div>
+          <div class="ind-desc">Heavy machinery, tooling &amp; ruggedized logistics</div>
+        </div>
+      </div>
+      <div class="ind-card rv3 d5">
+        <div class="ind-bg" style="background:linear-gradient(145deg,#0c0c0c,#12001a);color:rgba(255,215,0,.16);">◇</div>
+        <div class="ind-veil"></div>
+        <div class="ind-content">
+          <div class="ind-num">// 05</div>
+          <div class="ind-name">CONSUMER</div>
+          <div class="ind-desc">Appliances, retail packaging &amp; e-commerce</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ WHY US ═══════════════ -->
+<section id="why">
+  <div class="wrap">
+    <div class="rv">
+      <div class="s-eye">// Why Shri Sai Systems</div>
+      <h2 class="s-title">FOUR REASONS<br/>CUSTOMERS <span class="g">STAY.</span></h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card rv3 d1">
+        <div class="why-num">01</div>
+        <div class="why-title">100% CUSTOM</div>
+        <div class="why-text">Every order — large or small — is designed and cut to your exact product specifications. No off-the-shelf compromises.</div>
+      </div>
+      <div class="why-card rv3 d2">
+        <div class="why-num">02</div>
+        <div class="why-title">IN-HOUSE FACTORY</div>
+        <div class="why-text">Manufacturing happens at our West Tambaram facility. Full control of quality, lead time and cost — no middlemen.</div>
+      </div>
+      <div class="why-card rv3 d3">
+        <div class="why-num">03</div>
+        <div class="why-title">TRUSTED PARTNER</div>
+        <div class="why-text">GST-registered Indian business with 12+ years of experience and 500+ active customers across South India.</div>
+      </div>
+      <div class="why-card rv3 d4">
+        <div class="why-num">04</div>
+        <div class="why-title">FAST TURNAROUND</div>
+        <div class="why-text">Standard orders ship in 5–7 days. Repeat orders go out within 48 hours from our pre-approved tooling library — keeping your line moving.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ VIDEO DIVIDER 2 ═══════════════ -->
+<div class="vdiv">
+  <video autoplay muted loop playsinline>
+    <source src="videos/industrial2.mp4" type="video/mp4"/>
+    <source src="videos/sora.mp4" type="video/mp4"/>
+  </video>
+  <div class="vdiv-veil"></div>
+  <div class="vdiv-text">
+    <div class="vdiv-quote rv">Zero damage.<br/><span class="g">Zero</span> compromise.</div>
+  </div>
+</div>
+
+<!-- ═══════════════ FACTORY ═══════════════ -->
+<section id="factory">
+  <div class="wrap">
+    <div class="rv">
+      <div class="s-eye">// Inside the Factory</div>
+      <h2 class="s-title">WHERE EVERY<br/><span class="g">PIECE</span> IS BORN.</h2>
+      <p class="s-sub rv d2">From design to delivery — every product is engineered, cut and quality-checked in our West Tambaram facility.</p>
+    </div>
+
+    <div class="fac-grid">
+      <div class="fac-main">
+        <video autoplay muted loop playsinline>
+          <source src="videos/sora.mp4" type="video/mp4"/>
+          <source src="videos/industrial1.mp4" type="video/mp4"/>
+        </video>
+        <div class="fac-lbl">Foam Cutting Line</div>
+      </div>
+      <div class="fac-side">
+        <div class="fac-sub">
+          <video autoplay muted loop playsinline>
+            <source src="videos/portrait1.mp4" type="video/mp4"/>
+            <source src="videos/industrial1.mp4" type="video/mp4"/>
+          </video>
+          <div class="fac-lbl">Production Floor</div>
+        </div>
+        <div class="fac-sub">
+          <video autoplay muted loop playsinline>
+            <source src="videos/industrial2.mp4" type="video/mp4"/>
+            <source src="videos/sora.mp4" type="video/mp4"/>
+          </video>
+          <div class="fac-lbl">Quality Control</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CUSTOMER FEEDBACK ═══════════════ -->
+<section id="feedback">
+  <div class="wrap">
+    <div class="rv">
+      <div class="s-eye">// Customer Reviews</div>
+      <h2 class="s-title">WHAT OUR<br/><span class="g">CUSTOMERS</span><br/>ARE SAYING.</h2>
+      <p class="s-sub rv d2">Honest reviews from manufacturers we've been packaging for since day one.</p>
+    </div>
+
+    <div class="fb-grid">
+      <div class="fb-testimonials">
+        <div class="fb-card rv3 d1">
+          <div class="fb-stars">★ ★ ★ ★ ★</div>
+          <div class="fb-quote-ico">"</div>
+          <div class="fb-text">Shri Sai Systems has been our packaging partner for over five years. Their custom ESD foam inserts protect our PCBs perfectly — zero damage rate since we switched. Quick lead times and very responsive team.</div>
+          <div class="fb-author">
+            <div class="fb-author-avatar">RK</div>
+            <div>
+              <div class="fb-author-name">Ramesh Kumar</div>
+              <div class="fb-author-co">// Procurement · Electronics Mfg., Chennai</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fb-card rv3 d2">
+          <div class="fb-stars">★ ★ ★ ★ ★</div>
+          <div class="fb-quote-ico">"</div>
+          <div class="fb-text">We needed corrugated PP bins for our automotive line — they delivered samples in 3 days and full order within a week. Quality is excellent, and the price is competitive. Highly recommend for any industrial packaging need.</div>
+          <div class="fb-author">
+            <div class="fb-author-avatar">SV</div>
+            <div>
+              <div class="fb-author-name">Suresh Venkat</div>
+              <div class="fb-author-co">// Plant Manager · Auto Components</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fb-card rv3 d3">
+          <div class="fb-stars">★ ★ ★ ★ ★</div>
+          <div class="fb-quote-ico">"</div>
+          <div class="fb-text">Excellent service and product quality. The ESD PCB magazine trolleys they supplied have been working flawlessly on our shop floor. Customer support is always quick to respond.</div>
+          <div class="fb-author">
+            <div class="fb-author-avatar">PM</div>
+            <div>
+              <div class="fb-author-name">Priya M.</div>
+              <div class="fb-author-co">// Operations · SMT Assembly</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fb-form-wrap rvr">
+        <div class="fb-form-title">SHARE YOUR EXPERIENCE</div>
+        <div class="fb-form-sub">Your feedback helps us improve and helps other buyers make confident decisions. Tell us how we did.</div>
+        <form class="fb-form" onsubmit="handleFeedback(event)">
+          <div class="fb-form-field">
+            <span class="fb-form-lbl">Your Name *</span>
+            <input type="text" placeholder="Full Name" required/>
+          </div>
+          <div class="fb-form-field">
+            <span class="fb-form-lbl">Company</span>
+            <input type="text" placeholder="Company Name"/>
+          </div>
+          <div class="fb-form-field">
+            <span class="fb-form-lbl">Email</span>
+            <input type="email" placeholder="your@email.com"/>
+          </div>
+          <div class="fb-rating-row">
+            <span class="fb-rating-lbl">Rate Us</span>
+            <div class="fb-rating" id="rating">
+              <span class="fb-rating-star on" data-r="1">★</span>
+              <span class="fb-rating-star on" data-r="2">★</span>
+              <span class="fb-rating-star on" data-r="3">★</span>
+              <span class="fb-rating-star on" data-r="4">★</span>
+              <span class="fb-rating-star on" data-r="5">★</span>
+            </div>
+          </div>
+          <div class="fb-form-field">
+            <span class="fb-form-lbl">Your Feedback *</span>
+            <textarea placeholder="Tell us about your experience..." required></textarea>
+          </div>
+          <button type="submit" class="fb-form-submit">Submit Review →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="rv">
+      <div class="s-eye">// Get in Touch</div>
+      <h2 class="s-title">LET'S TALK<br/><span class="g">PACKAGING.</span></h2>
+      <p class="s-sub rv d2">Send us your product specs, photo or sample — we'll respond with a quote within 24 hours.</p>
+    </div>
+
+    <div class="con-grid">
+      <div class="rvl">
+        <div class="con-info-row">
+          <div class="con-info-block">
+            <div class="con-info-ttl">// Phone</div>
+            <div class="con-info-val">
+              <a href="tel:+919360934945">+91 9360934945</a><br/>
+              <a href="tel:+919944057547">+91 9944057547</a>
+            </div>
+          </div>
+          <div class="con-info-block">
+            <div class="con-info-ttl">// Email</div>
+            <div class="con-info-val">
+              <a href="mailto:srisaisystems21@gmail.com">srisaisystems21@<br/>gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="con-addresses">
+          <div class="con-addr">
+            <div class="con-addr-ttl">// Office</div>
+            <div class="con-addr-val">No. 6, Amman Koil Street,<br/>Kumananchavadi,<br/>Poonamallee,<br/>Chennai – 600 056</div>
+          </div>
+          <div class="con-addr">
+            <div class="con-addr-ttl">// Factory</div>
+            <div class="con-addr-val">No. 2/4, Burma Colony,<br/>Thiruneermalai Road,<br/>West Tambaram,<br/>Chennai – 600 045</div>
+          </div>
+        </div>
+
+        <div class="con-info-block" style="margin-top:2px;">
+          <div class="con-info-ttl">// GSTIN — Govt. of India</div>
+          <div class="con-info-val" style="font-family:var(--font-mono);letter-spacing:.1em;color:var(--gold);">33HZNPS4636B1Z5</div>
+          <div style="font-family:var(--font-mono);font-size:.55rem;letter-spacing:.18em;color:var(--white-muted);text-transform:uppercase;margin-top:.5rem;">Form GST REG-06 · Rule 10(1)</div>
+        </div>
+      </div>
+
+      <div class="con-form-side rvr">
+        <div class="con-form-card">
+          <div class="con-form-title">SEND AN ENQUIRY</div>
+          <form class="con-form" onsubmit="handleEnquiry(event)">
+            <div class="con-row">
+              <div class="con-f">
+                <span class="con-f-lbl">Name *</span>
+                <input type="text" placeholder="Full Name" required/>
+              </div>
+              <div class="con-f">
+                <span class="con-f-lbl">Phone *</span>
+                <input type="tel" placeholder="+91 00000 00000" required/>
+              </div>
+            </div>
+            <div class="con-row">
+              <div class="con-f">
+                <span class="con-f-lbl">Email</span>
+                <input type="email" placeholder="your@email.com"/>
+              </div>
+              <div class="con-f">
+                <span class="con-f-lbl">Product Category</span>
+                <select>
+                  <option value="">Select Category</option>
+                  <option>ESD Pink Foam Inserts</option>
+                  <option>ESD Boxes &amp; Bins</option>
+                  <option>EPE Foam Packaging</option>
+                  <option>Bubble Bags &amp; Pouches</option>
+                  <option>PP Corrugated Boxes</option>
+                  <option>Carton Boxes &amp; Trolleys</option>
+                  <option>Custom Solution</option>
+                </select>
+              </div>
+            </div>
+            <div class="con-f con-f-full">
+              <span class="con-f-lbl">Quantity</span>
+              <input type="text" placeholder="e.g. 500 units / month"/>
+            </div>
+            <div class="con-f con-f-full">
+              <span class="con-f-lbl">Your Requirement *</span>
+              <textarea placeholder="Tell us about your product, dimensions, or send a brief..." required></textarea>
+            </div>
+            <button type="submit" class="con-submit">Send Enquiry →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">SHRI SAI <span>SYSTEMS</span></div>
+        <div class="foot-desc">Total packing solution — ESD packaging, anti-static foam, PP corrugated boxes &amp; protective inserts. Manufactured in Chennai, delivered across India.</div>
+        <div class="foot-gst">
+          <span class="foot-gst-lbl">GSTIN · Govt. of India</span>
+          33HZNPS4636B1Z5
+        </div>
+      </div>
+      <div>
+        <div class="foot-col-ttl">// Products</div>
+        <ul class="foot-links">
+          <li><a href="#products">ESD Pink Foam</a></li>
+          <li><a href="#products">ESD Boxes &amp; Bins</a></li>
+          <li><a href="#products">EPE Foam</a></li>
+          <li><a href="#products">Bubble Bags</a></li>
+          <li><a href="#products">PP Boxes</a></li>
+          <li><a href="#products">Carton &amp; Trolleys</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-col-ttl">// Company</div>
+        <ul class="foot-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#feedback">Customer Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="foot-col-ttl">// Get in Touch</div>
+        <div class="foot-contact-row">
+          <strong>Phone</strong><br/>
+          +91 9360934945<br/>
+          +91 9944057547<br/><br/>
+          <strong>Email</strong><br/>
+          srisaisystems21@gmail.com<br/><br/>
+          <strong>Office</strong><br/>
+          Poonamallee, Chennai – 600 056<br/><br/>
+          <strong>Factory</strong><br/>
+          West Tambaram, Chennai – 600 045
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="foot-copy">© 2026 SHRI SAI SYSTEMS · TOTAL PACKING SOLUTION · ALL RIGHTS RESERVED</div>
+      <div class="foot-tag">ENGINEERED FOAM PROTECTION</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── GALLERY: FILTER + LIGHTBOX + MAGNETIC HOVER ──────────────────────
+(function(){
+  const chips=document.querySelectorAll('.gal-chip');
+  const tiles=document.querySelectorAll('.gi');
+  chips.forEach(c=>{
+    c.addEventListener('click',()=>{
+      chips.forEach(x=>x.classList.remove('on'));
+      c.classList.add('on');
+      const f=c.dataset.filter;
+      tiles.forEach(t=>{
+        const match = (f==='all' || t.dataset.cat===f);
+        t.classList.toggle('dim', !match);
+      });
+    });
+  });
+
+  // Magnetic hover on tiles
+  tiles.forEach(t=>{
+    let raf;
+    t.addEventListener('mousemove',e=>{
+      const r=t.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5;
+      const y=(e.clientY-r.top)/r.height-.5;
+      cancelAnimationFrame(raf);
+      raf=requestAnimationFrame(()=>{
+        const img=t.querySelector('.gi-img');
+        if(img) img.style.transform=`scale(1.1) translate(${x*-8}px, ${y*-8}px)`;
+        t.style.transform=`perspective(1200px) rotateY(${x*6}deg) rotateX(${-y*4}deg) translateY(-3px)`;
+      });
+    });
+    t.addEventListener('mouseleave',()=>{
+      const img=t.querySelector('.gi-img');
+      if(img) img.style.transform='';
+      t.style.transform='';
+    });
+  });
+
+  // Lightbox
+  const lb=document.getElementById('lightbox');
+  const lbImg=document.getElementById('lb-img');
+  const lbCat=document.getElementById('lb-cat');
+  const lbTitle=document.getElementById('lb-title');
+  const lbDesc=document.getElementById('lb-desc');
+  const lbSpec=document.getElementById('lb-spec');
+  const lbCounter=document.getElementById('lb-counter');
+  let allTiles=[], curIdx=0;
+
+  function showLB(i){
+    const visible=[...document.querySelectorAll('.gi:not(.dim)')];
+    allTiles=visible;
+    curIdx=visible.indexOf(allTiles[i] || visible[0]);
+    if(curIdx<0) curIdx=0;
+    update();
+    lb.classList.add('open');
+  }
+  function update(){
+    const t=allTiles[curIdx];
+    if(!t) return;
+    lbImg.style.backgroundImage=`url('${t.dataset.img}')`;
+    lbCat.textContent='// '+t.dataset.cat.toUpperCase().replace('-',' ');
+    lbTitle.textContent=t.dataset.title;
+    lbDesc.textContent=t.dataset.desc;
+    lbSpec.textContent=t.dataset.spec;
+    lbCounter.textContent=`${String(curIdx+1).padStart(2,'0')} / ${String(allTiles.length).padStart(2,'0')}`;
+  }
+  window.navLB=function(dir){
+    curIdx=(curIdx+dir+allTiles.length)%allTiles.length;
+    update();
+  };
+  window.closeLB=function(e){
+    if(e===true||e.target===lb) lb.classList.remove('open');
+  };
+
+  tiles.forEach((t,i)=>{
+    t.addEventListener('click',(e)=>{
+      e.stopPropagation();
+      const visible=[...document.querySelectorAll('.gi:not(.dim)')];
+      const idx=visible.indexOf(t);
+      if(idx>=0){ allTiles=visible; curIdx=idx; update(); lb.classList.add('open'); }
+    });
+  });
+
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('open')) return;
+    if(e.key==='Escape') closeLB(true);
+    if(e.key==='ArrowLeft') navLB(-1);
+    if(e.key==='ArrowRight') navLB(1);
+  });
+})();
+
+// ── CURSOR ────────────────────────────────────────────────────────────
+const dot=document.getElementById('c-dot'),ring=document.getElementById('c-ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  dot.style.left=mx+'px';dot.style.top=my+'px';
+});
+(function animRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing)})();
+document.querySelectorAll('a,button,.pc,.ind-card,.gi,.gal-chip,.gi-expand,.lb-close,.lb-nav,.why-card,.fb-card,.fb-rating-star').forEach(el=>{
+  el.addEventListener('mouseenter',()=>ring.classList.add('big'));
+  el.addEventListener('mouseleave',()=>ring.classList.remove('big'));
+});
+
+// ── SCROLL PROGRESS ───────────────────────────────────────────────────
+const sprog=document.getElementById('sprogress');
+window.addEventListener('scroll',()=>{
+  const pct=window.scrollY/(document.body.scrollHeight-window.innerHeight);
+  sprog.style.transform=`scaleX(${pct})`;
+},{passive:true});
+
+// ── NAV ───────────────────────────────────────────────────────────────
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('solid',window.scrollY>80),{passive:true});
+
+// ── HERO VIDEO PARALLAX ───────────────────────────────────────────────
+const hv=document.getElementById('hero-vid');
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY;
+  if(y<window.innerHeight*1.5) hv.style.transform=`translateY(${y*.25}px)`;
+},{passive:true});
+
+// ── REVEAL ────────────────────────────────────────────────────────────
+const rvIO=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('vis'); });
+},{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+document.querySelectorAll('.rv,.rvl,.rvr,.rv3').forEach(el=>rvIO.observe(el));
+
+// ── COUNT UP ──────────────────────────────────────────────────────────
+const cuIO=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting&&!e.target.dataset.done){
+      e.target.dataset.done='1';
+      const tgt=+e.target.dataset.t,dur=1800,start=performance.now();
+      (function step(now){
+        const p=Math.min((now-start)/dur,1),ease=1-Math.pow(1-p,3);
+        e.target.textContent=Math.round(ease*tgt);
+        if(p<1) requestAnimationFrame(step);
+      })(start);
+    }
+  });
+},{threshold:.4});
+document.querySelectorAll('.cu').forEach(el=>cuIO.observe(el));
+
+// ── HORIZONTAL PRODUCTS SCROLL ────────────────────────────────────────
+(function(){
+  const outer=document.querySelector('.products-sticky-outer');
+  const track=document.getElementById('products-track');
+  const fill=document.getElementById('products-prog-fill');
+  if(!outer||!track) return;
+  function update(){
+    const rect=outer.getBoundingClientRect();
+    const outerH=outer.offsetHeight;
+    const progress=Math.max(0,Math.min(1,(-rect.top)/(outerH-window.innerHeight)));
+    const maxTranslate=Math.max(0, track.scrollWidth-track.parentElement.offsetWidth);
+    track.style.transform=`translateX(${-progress*maxTranslate}px)`;
+    fill.style.width=(progress*100)+'%';
+    // 3D rotate cards as they pass through center
+    document.querySelectorAll('.pc').forEach(pc=>{
+      const r=pc.getBoundingClientRect();
+      const cx=(r.left+r.right)/2;
+      const dist=(cx-window.innerWidth/2)/window.innerWidth;
+      pc.style.transform=`perspective(900px) rotateY(${dist*-10}deg)`;
+    });
+  }
+  window.addEventListener('scroll',update,{passive:true});
+  window.addEventListener('resize',update,{passive:true});
+  update();
+})();
+
+// ── 3D TILT ON HOVER ──────────────────────────────────────────────────
+document.querySelectorAll('.ind-card,.why-card,.gi').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5;
+    const y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`perspective(1000px) rotateY(${x*10}deg) rotateX(${-y*6}deg) scale(1.02)`;
+  });
+  card.addEventListener('mouseleave',()=>{
+    card.style.transform='perspective(1000px) rotateX(0) rotateY(0) scale(1)';
+    card.style.transition='transform .4s ease';
+    setTimeout(()=>card.style.transition='transform .18s ease',400);
+  });
+  card.addEventListener('mouseenter',()=>card.style.transition='transform .18s ease');
+});
+
+// ── VIDEO PARALLAX ────────────────────────────────────────────────────
+document.querySelectorAll('.vdiv video').forEach(v=>{
+  const p=v.closest('.vdiv');
+  window.addEventListener('scroll',()=>{
+    const r=p.getBoundingClientRect();
+    const mid=r.top+r.height/2-window.innerHeight/2;
+    v.style.transform=`scale(1.08) translateY(${mid*.08}px)`;
+  },{passive:true});
+});
+
+// ── RATING STARS ──────────────────────────────────────────────────────
+(function(){
+  const stars=document.querySelectorAll('#rating .fb-rating-star');
+  let current=5;
+  stars.forEach(s=>{
+    s.addEventListener('click',()=>{
+      current=+s.dataset.r;
+      stars.forEach(st=>st.classList.toggle('on',+st.dataset.r<=current));
+    });
+    s.addEventListener('mouseenter',()=>{
+      const h=+s.dataset.r;
+      stars.forEach(st=>st.classList.toggle('on',+st.dataset.r<=h));
+    });
+  });
+  document.getElementById('rating').addEventListener('mouseleave',()=>{
+    stars.forEach(st=>st.classList.toggle('on',+st.dataset.r<=current));
+  });
+})();
+
+function handleFeedback(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('.fb-form-submit');
+  btn.textContent='Sending…'; btn.style.opacity='.7';
+  setTimeout(()=>{btn.textContent='✓ Thank You — Review Submitted';btn.style.background='#B8860B';btn.style.opacity='1';},1200);
+}
+
+function handleEnquiry(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('.con-submit');
+  btn.textContent='Sending…'; btn.style.opacity='.7';
+  setTimeout(()=>{btn.textContent='✓ Enquiry Received — We\u0027ll Call Back';btn.style.background='#B8860B';btn.style.opacity='1';},1400);
+}
+
+// ── VIDEO PERSISTENCE ─────────────────────────────────────────────────
+document.querySelectorAll('video').forEach((v,i)=>{
+  const k='vp'+i;
+  v.addEventListener('timeupdate',()=>{try{localStorage.setItem(k,v.currentTime);}catch(e){}});
+  try{const s=+localStorage.getItem(k);if(s&&isFinite(s))v.currentTime=s;}catch(e){}
+});
+</script>
+</body>
+</html>

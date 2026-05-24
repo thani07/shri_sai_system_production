@@ -1,0 +1,32 @@
+#stats {
+  background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+  border-top: 1px solid rgba(255,215,0,.12);
+  border-bottom: 1px solid rgba(255,215,0,.12);
+  padding: 4.5rem 0;
+  position: relative; z-index: 1;
+  box-shadow: inset 0 1px 0 rgba(255,215,0,.04);
+}
+.stats-row {
+  max-width: 1400px; margin: 0 auto; padding: 0 3.5rem;
+  display: grid; grid-template-columns: repeat(4,1fr);
+}
+.stat { text-align: center; padding: 0 2rem; position: relative; }
+.stat:not(:last-child)::after {
+  content: ''; position: absolute; right: 0; top: 15%; bottom: 15%;
+  width: 1px; background: rgba(255,215,0,.1);
+}
+.stat-n {
+  font-family: var(--font-display); font-size: 3.8rem;
+  background: var(--gold-grad); background-size: 200% 200%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1; letter-spacing: .02em;
+  filter: drop-shadow(0 2px 20px rgba(255,215,0,.2));
+  animation: shineMove 5s ease-in-out infinite;
+}
+.stat-u { font-size: 1.7rem; color: var(--gold2); }
+.stat-l {
+  font-family: var(--font-mono); font-size: .62rem;
+  letter-spacing: .2em; text-transform: uppercase;
+  color: var(--white-dim); margin-top: .7rem;
+}

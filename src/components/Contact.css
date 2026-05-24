@@ -1,0 +1,108 @@
+#contact { padding: 9rem 0; background: var(--bg); position: relative; }
+
+.con-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 4rem; margin-top: 5rem; }
+
+/* Info blocks */
+.con-info-row     { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 2px; }
+.con-info-block {
+  background: linear-gradient(150deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 2.2rem;
+  position: relative; border-top: 1.5px solid var(--gold);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 6px 20px rgba(0,0,0,.3);
+  overflow: hidden;
+}
+.con-info-block::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 40%);
+}
+.con-info-ttl {
+  font-family: var(--font-mono); font-size: .58rem;
+  letter-spacing: .22em; color: var(--gold);
+  text-transform: uppercase; margin-bottom: .8rem;
+}
+.con-info-val { font-size: .95rem; color: var(--white); line-height: 1.7; }
+.con-info-val a { color: var(--white); text-decoration: none; }
+.con-info-val a:hover { color: var(--gold); }
+
+/* Address blocks */
+.con-addresses { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 2px; }
+.con-addr {
+  background: linear-gradient(150deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 2rem;
+  border-top: 1.5px solid rgba(255,215,0,.35);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 6px 20px rgba(0,0,0,.3);
+}
+.con-addr-ttl {
+  font-family: var(--font-mono); font-size: .58rem;
+  letter-spacing: .22em; color: var(--gold);
+  text-transform: uppercase; margin-bottom: .8rem;
+}
+.con-addr-val { font-size: .9rem; color: var(--white-dim); line-height: 1.75; }
+
+/* Enquiry form card */
+.con-form-card {
+  background: linear-gradient(160deg, rgba(26,26,26,.95) 0%, rgba(13,13,13,.95) 100%);
+  padding: 3rem;
+  position: relative;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 16px 48px rgba(0,0,0,.4);
+  overflow: hidden;
+}
+.con-form-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  animation: shineMove 5s ease-in-out infinite;
+}
+.con-form-card::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, transparent 35%);
+}
+.con-form-title {
+  font-family: var(--font-display); font-size: 1.8rem;
+  color: var(--white); letter-spacing: .03em; margin-bottom: 1.5rem;
+}
+.con-form { display: flex; flex-direction: column; gap: 2px; }
+.con-row  { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+.con-f    { background: var(--bg); position: relative; }
+.con-f-full { grid-column: 1 / -1; }
+.con-f-lbl {
+  font-family: var(--font-mono); font-size: .56rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  color: var(--white-muted); padding: .7rem 1rem 0;
+  background: var(--bg); display: block;
+}
+.con-f input,
+.con-f textarea,
+.con-f select {
+  width: 100%; background: var(--bg); border: none;
+  border-bottom: 1px solid rgba(255,215,0,.1);
+  color: var(--white); font-family: var(--font-body); font-size: .92rem;
+  padding: .7rem 1rem 1rem; outline: none;
+  transition: border-color .3s, background .3s;
+}
+.con-f input:focus,
+.con-f textarea:focus,
+.con-f select:focus { border-bottom-color: var(--gold); background: var(--bg2); }
+.con-f textarea { resize: vertical; min-height: 110px; }
+.con-f select option { background: var(--bg); }
+.con-submit {
+  font-family: var(--font-mono); font-size: .72rem;
+  letter-spacing: .15em; text-transform: uppercase;
+  background: var(--gold-grad); background-size: 200% 200%;
+  color: #3a2800; font-weight: 600;
+  border: none; padding: 1.1rem 2.5rem; cursor: none;
+  align-self: flex-start; margin-top: 1rem;
+  transition: box-shadow .3s, transform .2s, background-position .4s;
+  box-shadow: 0 6px 22px rgba(255,215,0,.3), inset 0 1px 0 rgba(255,255,255,.45);
+  position: relative; overflow: hidden;
+}
+.con-submit::after {
+  content: ''; position: absolute; top: 0; left: -100%;
+  width: 50%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+  transition: left .7s;
+}
+.con-submit:hover::after { left: 150%; }
+.con-submit:hover {
+  box-shadow: 0 10px 38px var(--gold-glow), inset 0 1px 0 rgba(255,255,255,.6);
+  transform: translateY(-3px); background-position: 100% 50%;
+}

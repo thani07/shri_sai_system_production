@@ -1,0 +1,79 @@
+#products { background: var(--bg); position: relative; }
+.products-sticky-outer { height: 500vh; position: relative; }
+.products-sticky {
+  position: sticky; top: 0; height: 100vh; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.products-header { padding: 0 3.5rem; margin-bottom: 2rem; position: relative; z-index: 2; }
+.products-track-wrap { overflow: hidden; position: relative; }
+.products-track { display: flex; gap: 2px; will-change: transform; }
+
+/* ── Product card ── */
+.pc {
+  flex: 0 0 min(440px,32vw); min-width: 280px;
+  height: 60vh; min-height: 460px;
+  background: var(--surface-solid);
+  position: relative; overflow: hidden; cursor: none;
+  transition: transform .2s ease;
+  transform: perspective(900px) rotateY(0deg);
+  box-shadow: 0 30px 60px rgba(0,0,0,.4);
+}
+.pc::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 3;
+  background: linear-gradient(135deg, rgba(255,255,255,0.06) 0%, transparent 30%, transparent 70%, rgba(255,215,0,0.04) 100%);
+}
+.pc-img {
+  position: absolute; inset: 0;
+  background-size: cover; background-position: center;
+  transition: transform .6s ease; filter: brightness(.9);
+}
+.pc:hover .pc-img { transform: scale(1.07); filter: brightness(1); }
+.pc-veil {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(8,8,8,.98) 0%, rgba(8,8,8,.35) 55%, rgba(8,8,8,.1) 100%);
+}
+.pc-border {
+  position: absolute; inset: 0;
+  border: 1px solid rgba(255,215,0,.08); transition: border-color .4s;
+}
+.pc:hover .pc-border { border-color: rgba(255,215,0,.3); }
+.pc-content { position: absolute; bottom: 0; left: 0; right: 0; padding: 2.5rem 2.2rem; }
+.pc-num {
+  font-family: var(--font-mono); font-size: .58rem;
+  color: var(--gold); letter-spacing: .25em; margin-bottom: 1rem;
+}
+.pc-name {
+  font-family: var(--font-display); font-size: 1.9rem;
+  color: var(--white); margin-bottom: .6rem; letter-spacing: .04em;
+}
+.pc-desc { font-size: .82rem; color: var(--white-dim); line-height: 1.55; margin-bottom: 1.2rem; }
+.pc-items {
+  font-family: var(--font-mono); font-size: .58rem;
+  color: var(--gold3); letter-spacing: .12em; line-height: 1.6;
+  border-top: 1px solid rgba(255,215,0,.1); padding-top: 1rem;
+}
+.pc-arrow {
+  position: absolute; top: 1.5rem; right: 1.5rem;
+  width: 38px; height: 38px;
+  background: linear-gradient(145deg, rgba(255,215,0,.18) 0%, rgba(255,215,0,.04) 100%);
+  border: 1px solid rgba(255,215,0,.35);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold); font-size: 1rem; z-index: 4;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.1);
+  transition: background .3s, transform .3s, box-shadow .3s;
+}
+.pc:hover .pc-arrow {
+  background: var(--gold-grad); color: #3a2800; transform: rotate(45deg);
+  box-shadow: 0 4px 16px rgba(255,215,0,.4), inset 0 1px 0 rgba(255,255,255,.4);
+}
+
+/* ── Progress bar ── */
+.products-progress {
+  margin: 1.5rem 3.5rem 0;
+  height: 1px; background: rgba(255,215,0,.1); position: relative;
+}
+.products-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold3), var(--gold));
+  transform-origin: left; transition: width .05s linear;
+}

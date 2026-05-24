@@ -1,0 +1,41 @@
+#industries { padding: 9rem 0; background: var(--bg); }
+
+.ind-grid {
+  display: grid; grid-template-columns: repeat(5,1fr);
+  gap: 2px; margin-top: 4rem;
+}
+.ind-card {
+  position: relative; overflow: hidden;
+  padding: 3rem 2rem; min-height: 300px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  cursor: none;
+  transition: transform .18s ease;
+}
+.ind-card:hover { transform: perspective(1000px) rotateY(0) rotateX(0) scale(1.02); }
+.ind-bg {
+  position: absolute; inset: 0; z-index: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 5rem; font-weight: 700;
+}
+.ind-veil {
+  position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(to top, rgba(5,5,5,.96) 0%, rgba(5,5,5,.45) 55%, rgba(5,5,5,.2) 100%);
+}
+.ind-content { position: relative; z-index: 2; }
+.ind-num {
+  font-family: var(--font-mono); font-size: .58rem;
+  color: var(--gold); letter-spacing: .22em; margin-bottom: .8rem;
+}
+.ind-name {
+  font-family: var(--font-display); font-size: 1.5rem;
+  color: var(--white); letter-spacing: .04em; margin-bottom: .6rem;
+}
+.ind-desc { font-size: .82rem; color: var(--white-dim); line-height: 1.55; }
+
+/* hover accent */
+.ind-card::after {
+  content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-grad); background-size: 200% 200%;
+  transform: scaleX(0); transform-origin: left; transition: transform .4s;
+}
+.ind-card:hover::after { transform: scaleX(1); animation: shineMove 3s ease infinite; }
