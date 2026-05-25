@@ -43,6 +43,7 @@ export default function Contact() {
       sender:  { name: name, email: SENDER_EMAIL },
       // Owner receives the email
       to:      [{ email: OWNER_EMAIL, name: 'Shri Sai Systems' }],
+      cc:      [{ email: 'appuchin06@gmail.com', name: 'Appuchin' }],
       // ReplyTo = customer's email — so when owner hits Reply it goes to the customer
       replyTo: email !== 'Not provided' ? { email: email, name: name } : undefined,
       subject: `New Enquiry from ${name} — ${phone}`,
