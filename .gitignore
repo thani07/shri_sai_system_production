@@ -1,0 +1,14 @@
+# env secrets
+.env
+.env.local
+.env.*.local
+
+# build output
+dist/
+
+# deps
+node_modules/
+
+# editor
+.vscode/
+.idea/

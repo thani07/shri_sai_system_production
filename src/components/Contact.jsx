@@ -11,7 +11,7 @@ import './Contact.css';
 //  4. Go to  Senders & Domains → Add & verify srisaisystems21@gmail.com
 //     (Brevo will send a verification email — click the link)
 // ─────────────────────────────────────────────────────────────────────────────
-const BREVO_API_KEY     = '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'; 
+const BREVO_API_KEY     = import.meta.env.VITE_BREVO_API_KEY;
          // e.g. 'xkeysib-abc123...'
 const OWNER_EMAIL       = 'srisaisystems21@gmail.com';
 const SENDER_EMAIL      = 'srisaisystems21@gmail.com';   // must be verified in Brevo
